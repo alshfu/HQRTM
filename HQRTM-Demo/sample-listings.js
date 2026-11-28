@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Legendgatan, Hisings Backa",
+    "url": "https://qasa.com/p/1516776",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8GYPF1B0XWADSE0WQJ8SV0S.jpg",
+    "description": "***Please send a short introduction about yourself when applying and please don't apply if you're more than 2 people.***\n\nBright and well-maintained second floor of a duplex house for rent in a safe and quiet residential area with free parking for residents. The unit is completely separated from the first floor and has a private entrance, offering good privacy.\n\nLocation:\n- Calm and safe neighborhood\n- 2-minute walk to Legendgatan bus stop\n- Approx. 900 m walk to Backa Kyrkogata bus stop\n\nApartment details:\n- Kitchenette suitable for everyday cooking\n- Walk-in closet with good storage space\n- Bathroom with bathtub\n- West-facing balcony with plenty of natural light\n- Washing machine inside the apartment\n\nFurnishing (partially furnished):\n- Bed\n- Dining table and chairs\n- Coffee table\n- TV stand\n- Electric stove, microwave oven, and toaster\n- Washing machine\n\nIncluded / not included:\n- Water included\n- 250 Mbps internet included\n- Electricity not included (on average 1000 sek per month)\n- Free outdoor parking included\n\nRental conditions\n- Suitable for one person or a couple\n- No pets, no children\n- Rental period: 1 year with possibility of extension\n\nThis apartment is ideal for tenants who appreciate a quiet and calm living environment. Preferably a working individual or couple with a regular daily routine.",
+    "district": "Hisings Backa",
+    "rooms": 2.5,
+    "area_m2": 60.0,
+    "rent": 10500,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Monsungatan, Göteborg",
     "url": "https://qasa.com/p/1516591",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8FCVNX17CD8WN34E9RX9ZNT.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Erik Dahlbergsgatan , Göteborg",
-    "url": "https://qasa.com/p/1516243",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8EJXTRRRBJYJZTE1SHZCVDH.jpg",
-    "description": "I en anrik byggnad från 1920-talet hittar ni denna fantastiska och fräscha 1:a, som känns som en 2:a, 43 m2 stor. Lägenheten ligger på Erik Dahlbergsgatan i Vasastaden, hjärtat av Göteborg! \n\nLägenheten har en välkomnande mindre hall, ett stort vardagsrum med avdelad sovplats och ett fräscht badrum. Det andra rummet är ett stort, modernt och välutrustat kök med såväl diskmaskin som mikrovågsugn. De stora djupt nischade fönstren vetter mot sydväst och ger ett härligt ljusinsläpp.\n\nOmrådet är mycket lugnt och tyst, trots sitt centrala läge. Vasastaden erbjuder närhet till allt från gourmetrestauranger till mysiga caféer och kvarterskrogar. Några minuter bort ligger Avenyn med ännu ett bredare utbud av butiker, restauranger och nattliv samt åt andra hållet ligger Haga och Järntorget med fler mysiga krogar och caféer. Goda kommunikationsmöjligheter finns bara ett stenkast från bostaden från både Vasa Viktoriagatan, Kapellplatsen, samt Vasaplatsen.\nDessutom perfekt belägen endast 5 minuter från Chalmers tekniska högskola och lika nära till Handelshögskolan.\n\nÄven nära till bekvämligheter som matbutiker, systembolag och träningsfaciliteter på Landala torg.\n\nDet ingår en 50-tums TV med bredband och Chromecast för underhållning. Lägenheten hyrs ut möblerad (matbord med fyra matstolar, soffa, soffbord och säng 140 cm bred.\n\nLägenheten hyrs ut p.g.a. praktikplats utomlands under minst ett års tid. Uthyrningen gäller primärt från årsskiftet tills vidare. Flexibilitet finns och kan avtalas separat.\n\nOm intresse för lägenheten och för fler frågor och bilder, hör av er!\n\nMed vänliga hälsningar, \nMax Ankerst",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 43.0,
-    "rent": 14000,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-11-28T03:59:34+00:00", "clock": "03:59:34"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-11-28T12:51:50+00:00", "clock": "12:51:50"};
