@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Liberagatan, Göteborg",
+    "url": "https://qasa.com/p/1474463",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M3T4R6BJDMB6ZX6CQT1F7JJ4.jpg",
+    "description": "Brf Norrsken, Karlastaden-\n\nLjus och välplanerad 2:a på 55 kvm, med öppen planlösning mellan kök och vardagsrum, högt i tak (2,7 m) och balkong. Lägenheten ligger på våning 4 i ett nybyggt hus med gym, garage och pizzeria i bottenplan.\n\nDetaljer:\n    •    Marbodalkök med ljusgrå luckor, betongmönstrad bänkskiva\n    •    Induktionshäll, integrerad diskmaskin, inbyggd mikro, rostfria vitvaror\n    •    Sovrum med skjutdörrsgarderob\n    •    Helkaklat badrum med duschvägg, kombimaskin (tvätt/tork), arbetsbänk, förvaring och dimbar belysning\n    •    Ekparkett i hela lägenheten\n    •    Förråd i hallen\n    •    Balkong \n\nOm området – Karlastaden (Lindholmen)\nPerfekt läge – centralt men lugnt. Färja till Stenpiren tar 10 min, buss till Centralstationen 10 min.\nNy stadsdel som växer snabbt med restauranger, kontor, butiker och service runt hörnet.\n\nBekvämligheter i huset:\n    •    STC gym\n    •    Garage\n    •    Pizzeria\n\nEl,vatten och avgift för internet tillkommer. \n\nVälkommen!\n\n\n\nBrf Norrsken, Karlastaden\n\nBright and well-planned 1-bedroom apartment (55 sqm) with open layout between kitchen and living room, high ceilings (2.7 m), and a balcony. Located on the 4th floor of a newly built building with a gym, garage, and pizzeria in the same complex.\n\nDetails:\n    •    Marbodal kitchen with light grey cabinets and concrete-style countertop\n    •    Induction cooktop, built-in microwave, integrated dishwasher, stainless steel appliances\n    •    Bedroom with sliding door wardrobe\n    •    Fully tiled bathroom with glass shower wall, washer/dryer combo, worktop and storage, dimmable spotlights\n    •    Oak parquet flooring throughout\n    •    Storage room in the hallway\n    •    Balcony with space for outdoor seating\n\nAbout the area – Karlastaden (Lindholmen)\nPerfect location – quiet yet central. 10 minutes by ferry to Stenpiren, 10 minutes by bus to Central Station.\nA new and growing neighborhood with restaurants, offices, shops, and everyday services just around the corner.\n\nBuilding amenities:\n    •    STC gym\n    •    Garage\n    •    Pizzeria\n\nElectricity, water, and internet are charged separately\n\nWelcome!",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 55.0,
+    "rent": 13500,
+    "floor": 0,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Brända Berget, Hovås",
     "url": "https://qasa.com/p/1517055",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8J1H6DE29T2WG6B9Y9C7PE7.png",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Maskinkajen, Göteborg",
-    "url": "https://qasa.com/p/1516850",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8H8DCN584JNV9WNQ9P4C4MH.jpg",
-    "description": "Hej!👋😊\n\nHar ETT RUM + EGEN toalett och dusch + jättestor balkong med finaste utsikten ledigt så snart som möjligt på Eriksberg (precis vid vattnet).\n\nHela 5-rumslägenheten är 140 m2.\n\nMycket bra och säkert läge med caféer och restauranger i närheten.\n\nRummet är ca:\n-11 m²\n-En säng\n-En garderob\n-Jättestor balkong med fin utsikt 🌊🌁\n-EGEN toalett/dusch 🛀\n-Skrivbord\n-Spegel\n-Stol\n-Egen plats i kyl/frys\n-Egen plats i köket\n-Wifi, el, värme\n-Tvättstuga som behöver bokas\n\nOBS! Hyra + deposition. (7500sek+7500sek.)\n\nKommunikationer:\n5 minuter till Klippans färjeläge (Majorna) med färja 285 mot Stenpiren (centrum ca 15 min).\nFrån Eriksbergstorget finns flera busslinjer: 19, 21, 42 och 99 som tar dig runt Göteborg.\n\n-Buss 42 trafikerar V Eriksberg – Skogome – Hjalmar Brantingsplatsen, bra för att nå stora delar av stan.\n\n-Buss 19 går mot Marklandsgatan / IKEA Bäckebol.\n\n-Buss 21 tar dig in mot centrum (exempelvis Nordstan/centralstationen).\n\n-Buss 99 går från Eriksberg mot Frölunda Torg.\n\nService & Shopping / Närservice:\nSystemet, ICA, Coop, Tempo, restauranger finns nära.\n\nVarmt välkommen att höra av dig om du är intresserad! \n\nRummet är perfekt för dig som vill bo bekvämt nära vatten, shopping och universitetet i Lindholmen. 😊",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 11.0,
-    "rent": 7500,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-11-29T01:39:43+00:00", "clock": "01:39:43"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-11-29T09:27:55+00:00", "clock": "09:27:55"};
