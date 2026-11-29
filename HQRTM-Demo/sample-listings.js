@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Brända Berget, Hovås",
+    "url": "https://qasa.com/p/1517055",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8J1H6DE29T2WG6B9Y9C7PE7.png",
+    "description": "Möblerad 2 med egen entré och balkong – natursköna Brottkärr/Nya Hovås\n\nEn trivsam och rymlig lägenhet om 60 m² i ett lugnt och attraktivt villaområde i Brottkärr, nära Nya Hovås. Lägenheten ligger i en välskött villa, högt och avskilt på en lugn återvändsgata. Här erbjuds ett bekvämt boende med egen entré, separat kök, badrum och en privat balkong med härlig kvällssol.\n\n### Naturnära med stadens bekvämligheter\n\nHär bor du med skogen och vackra promenadstråk precis utanför dörren. Amundöns naturreservat, havet, badplatser och småbåtshamnar finns på nära avstånd. Inom en km ligger populära Nya Hovås med ett brett utbud av restauranger, caféer, mataffärer, gym, apotek och annan service i en trivsam småstadsmiljö. Busshållplats finns precis nedanför backen med regelbundna förbindelser till bland annat Chalmers, Vasaplatsen och centrala Göteborg.\n\n### Om lägenheten\n\n- **60 m², 2 rum och kök**\n- Egen entré\n- Rymligt vardagsrum med utgång till balkongen\n- Separat sovrum\n- Eget kök med mindre diskmaskin\n- Badrum med badkar\n- Privat och avskild balkong med kvällssol\n- Möblerad med dubbelsäng från Hästens, soffa, soffbord och köksbord (frivilligt)\n- Loungesoffa på balkongen\n- Möjlighet att använda egna möbler efter överenskommelse vid långsiktig uthyrning\n- Splitter ny Tvättmaskin\n\nIngår ej i hyran:\n- El, värme, vatten, sophämtning tillkommer med 825kr/månad\n- Supersnabbt internet med fiber kan erbjudas för 340kr/månad\n- Parkeringsplats kan erbjudas för 430 kr/månad\n\n### Om uthyrningen\n\nLägenheten passar bäst för 1–2 personer som söker ett lugnt och långsiktigt boende.\n\nLägenheten är en separat del av vår villa där vi själva bor med vår familj. Vi värdesätter ett tryggt och trivsamt boende med ömsesidig respekt och hänsyn.\n\nVi söker skötsamma och ansvarsfulla hyresgäster med stabil ekonomi och goda referenser.\n\n**Rökfritt boende. Husdjursfritt boende önskas.**\n\nUthyrning till företag kan också vara aktuellt, förutsatt att de boende godkänns i förväg.\n\nVälkommen att höra av dig och berätta lite om dig själv!\n",
+    "district": "Hovås",
+    "rooms": 2.0,
+    "area_m2": 60.0,
+    "rent": 14620,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Kortedala Torg, Göteborg",
     "url": "https://qasa.com/p/1495057",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M62588T7E246XP9E4150NEJ1.png",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Legendgatan, Hisings Backa",
-    "url": "https://qasa.com/p/1516776",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8GYPF1B0XWADSE0WQJ8SV0S.jpg",
-    "description": "***Please send a short introduction about yourself when applying and please don't apply if you're more than 2 people.***\n\nBright and well-maintained second floor of a duplex house for rent in a safe and quiet residential area with free parking for residents. The unit is completely separated from the first floor and has a private entrance, offering good privacy.\n\nLocation:\n- Calm and safe neighborhood\n- 2-minute walk to Legendgatan bus stop\n- Approx. 900 m walk to Backa Kyrkogata bus stop\n\nApartment details:\n- Kitchenette suitable for everyday cooking\n- Walk-in closet with good storage space\n- Bathroom with bathtub\n- West-facing balcony with plenty of natural light\n- Washing machine inside the apartment\n\nFurnishing (partially furnished):\n- Bed\n- Dining table and chairs\n- Coffee table\n- TV stand\n- Electric stove, microwave oven, and toaster\n- Washing machine\n\nIncluded / not included:\n- Water included\n- 250 Mbps internet included\n- Electricity not included (on average 1000 sek per month)\n- Free outdoor parking included\n\nRental conditions\n- Suitable for one person or a couple\n- No pets, no children\n- Rental period: 1 year with possibility of extension\n\nThis apartment is ideal for tenants who appreciate a quiet and calm living environment. Preferably a working individual or couple with a regular daily routine.",
-    "district": "Hisings Backa",
-    "rooms": 2.5,
-    "area_m2": 60.0,
-    "rent": 10000,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-11-28T20:40:07+00:00", "clock": "20:40:07"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-11-29T01:39:43+00:00", "clock": "01:39:43"};
