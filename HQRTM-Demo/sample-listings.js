@@ -3,6 +3,51 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Mattsonsliden, Göteborg",
+    "url": "https://qasa.com/p/1517810",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8NRKYQ3VB3DB232S0V7AQJV.jpg",
+    "description": "Centralt boende med ingång från Andra Långgatan 48. Nära till spårvagn med tre olika linjer, mataffär, gym och restauranger. Lugnt område med närhet till slottsskogen. Tyst lägenhet utan ljud från grannar. \n\nLägenheten har stort badrum, nyrenoverat kök från Härjedalskök med moderna vitvaror, stora fönster med utsikt över älven och Karlatornet. Tvättstuga på samma plan några meter bort. Hiss hela vägen från Andra Långgatan. Stort förråd samt cykelrum. \n\nUthyres omöblerad! Internet 1000/1000 ingår i hyran. El, vatten och värme är också inkluderade i avgiften. ",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 31.0,
+    "rent": 10990,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Trulsegårdsvägen, Torslanda",
+    "url": "https://qasa.com/p/1517812",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8NRAMDKKBW7VN5M44D9SQCZ.jpg",
+    "description": "Möjlighet att hyra utan deposition via Samtrygg. Boka visning kostnadsfritt via länken nedan.\n\nKopiera länken till din webbläsare:\nhttps://www.samtrygg.se/object/zx5bcznfgb5cf3x18lpf/vastra-gotaland/torslanda/trulsegardsvagen-15/1-rok?utm_source=blocket&utm_medium=referral\n\nPå Samtrygg ser du alla bilder och kan ställa dina frågor direkt till oss. Vi hjälper dig gärna! Skapa ett gratis konto och boka visning på några minuter.\n\nOm bostaden:\nLiten stuga på tomten med sovloft och pentry, toalett och dusch samt fin altan i soligt läge. \r\nInternet och möjlighet att parkera finns.\r\n Passar utmärkt för säsongsarbetare eller student. Stugan är för 1 person. Totalrenoverat höst/vinter 2024 med nytt kök,dusch,toalett säng och soffa   Hyr helst ut terminsvis men kan diskuteras  300m till buss med ca 25 min in till centrala Göteborg  0,8km till fler busslinjer samt affär  Tvättmaskin finns i stugan.",
+    "district": "Torslanda",
+    "rooms": 1.0,
+    "area_m2": 15.0,
+    "rent": 5645,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Lilla nordfjällsvägen, Västra Frölunda",
+    "url": "https://qasa.com/p/1517505",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8M512YTQZ5QB2SRJNRETCN9.jpg",
+    "description": "Lägenheten har egen ingång och fullt utrustad för boende/övernattning. Lägenheten är byggd ovanför fristående garage. Ingen verksamhet i garage som innebär något ljud (ev parkering bil/MC) \n\n\nI lägenheten finns, kök med kyl, frys, spis och mickro. Säng 140cm, matsalsbord, köks utrustning, Mindre bord och soffa,  dusch och WC samt Tv 55tum (2022) Ny tvättmaskin/tork 2023.\nTillgång till uteplats med grill och utomhusmöbel. Vacker natur med havet inom gångavstånd.\n\nPassar student eller veckopendlade.\nI hyran ingår, trådlöst Wi-Fi, värme, el och vatten.\n\nBerätta lite om dig själv, ex anställd vart, studerar vart etc, ålder, framtidsplaner. Varför du tror att det passar er/dig? Förväntningar på mig som värd mm\n\nMed vänlig hälsning, \n\nJohan \n\n",
+    "district": "Västra Frölunda",
+    "rooms": 1.0,
+    "area_m2": 25.0,
+    "rent": 7500,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Hedtångsvägen, Hovås",
     "url": "https://qasa.com/p/1517426",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8MPHJ94PJF9DAATBDQ6M904.jpg",
@@ -60,51 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Sjupundsgatan, Göteborg",
-    "url": "https://qasa.com/p/1517425",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8KZKPZG61BPTRH7C07ZF2BW.jpg",
-    "description": "Hej! Jag hyr ut min bostadsrätt pga plugg på annan ort. Hyresgästföreningen tillåter uthyrning för ett år i taget med möjlighet att förlänga efter varje år. Lägenheten är helt ny, byggdes år 2022 och har endast haft en boende på deltid, därför helt nytt skick. Den ligger i ett nytt bostadsområde i Högsbohöjd, lett lugnt område nära naturen men också nära stan. Lägenheten är väldigt rymlig med mycket förvaringsplatser, hög i tak, stor badrum med golvvärme tvättmaskin och torktumlare och stor hall med fyra stora garderober. Finns även en liten sovalkov. I hyran ingår tv, internet, varmvatten, cykelförråd, tillgång till helt ny tvättstuga, bokningsbara festlokaler, uteplats, takterass samt flera gemensamma ytor för underhållning. Busshållplatsen ligger precis utanför huset (ca10m) och närmsta Ica ligger 100m bort.  Jag söker en hyresgäst som är skötsam, har en fast inkomst, är icke-rökare, har inga husdjur,  och har en öppen kommunikation. Det får max bo 2 personer i lägenheten. ",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 35.0,
-    "rent": 12000,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Brunnsbotorget, Hisings Backa",
-    "url": "https://qasa.com/p/1517090",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8JYSZRAGKH793EAQJBPSQER.jpg",
-    "description": "Rum att hyra Brunnsbotorget 3500 kr/mån\n \nLedigt rum i lugn och trivsam miljö vid Brunnsbotorget. Rummet passar dig som söker ett enkelt och prisvärt boende.\n \nDet här ingår:\n• Eget rum\n• Tillgång till kök och badrum\n• El, vatten, internet och värme ingår i hyran \nDeposition: Enligt överenskommelse\nTillträde: Omgående\n \nOm dig:\n• Icke-rökare\n• Inga husdjur\n• Skötsam och tystlåten",
-    "district": "Hisings Backa",
-    "rooms": 1.0,
-    "area_m2": 25.0,
-    "rent": 3500,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Kapellgatan, Göteborg",
-    "url": "https://qasa.com/p/1517190",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8KCZKSF9XY8X1PD2KEX21NN.jpg",
-    "description": "Hej,\nvi hyr ut ett ljust rymligt rum i charmerande lägenhet mitt i Göteborg, takvåning med utsikt över takåsarna i centrala Göteborg. (Bästa läget i stan) Kapellgatan (Vasastan) nära Chalmers ca:500m, Handelshögskolan, Sahlgrenska, Slottsskogen, Avenyn, mm mm. \nDet är ett lugnt område med tillgång till allt som mataffär, systembolag, gym, vårdcentral, apotek, restauranger och caféer precis utanför porten. \nRummet har tre garderober och är möblerat med 90cm säng, 2st stolar och ett litet bord, tv och en divan. El och bredband ingår i hyran.\nRummet lämpar sig bäst för studenter eller pendlare. Endast lugn och skötsam person. Rummet är bara för en person.\nJag förväntar att hyresgäst har arbete eller regelbundna studier.\n \nTillgång till kök, dusch (badkar), tvättmaskin (tvättstuga) och toalett. Balkonger finns i trappuppgång, hiss. \nInflyttning enligt överenskommelse.\n3 månaders uppsägningstid.\nVi som bor här är ett par som är lugna och skötsamma.\nKommunikationer\nMycket goda kommunikationer och nära till allt.\n\nHör av er om det verkar intressant. ",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 12.0,
-    "rent": 6500,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-11-30T00:14:37+00:00", "clock": "00:14:37"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-11-30T08:39:04+00:00", "clock": "08:39:04"};
