@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Rösebergsgatan , Göteborg",
+    "url": "https://qasa.com/p/1522210",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M91K97Q5ANK45495HBCDH90F.jpg",
+    "description": "Rymlig och fullt möblerad etta i villa – egen ingång & nära kollektivtrafik\n\nVälkommen till denna trivsamma och välplanerade etta med separat kök och badrum, belägen som en del av en villa med egen ingång. Lägenheten hyrs ut fullt möblerad och passar perfekt för dig som söker ett bekvämt och lugnt boende med goda kommunikationer.\n\nOm bostaden:\n\t•\tRymlig etta med smart planlösning\n\t•\tSeparat kök med full utrustning inklusive tvättmaskin och torktumlare\n\t•\tFräscht badrum med dusch\n\t•\tFyra fönster som ger fint ljusinsläpp – två mindre i köket samt ett stort och ett mindre i rummet\n\t•\tEgen ingång för extra privatliv\n\nI hyran ingår:\n\t•\tVärme\n\t•\tBredband\n\t•\tSophämtning\n\nLäge:\n\t•\tLugnt och trevligt område\n\t•\tCa 10–15 minuters promenad till närmaste spårvagns- eller busshållplats\n\nUthyres i 6 månader med möjlighet till förlängning.\n",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 41.0,
+    "rent": 7300,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Liberagatan, Göteborg",
+    "url": "https://qasa.com/p/1474463",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M3T4R6BJDMB6ZX6CQT1F7JJ4.jpg",
+    "description": "Brf Norrsken, Karlastaden-\n\nLjus och välplanerad 2:a på 55 kvm, med öppen planlösning mellan kök och vardagsrum, högt i tak (2,7 m) och balkong. Lägenheten ligger på våning 4 i ett nybyggt hus med gym, garage och pizzeria i bottenplan.\n\nDetaljer:\n    •    Marbodalkök med ljusgrå luckor, betongmönstrad bänkskiva\n    •    Induktionshäll, integrerad diskmaskin, inbyggd mikro, rostfria vitvaror\n    •    Sovrum med skjutdörrsgarderob\n    •    Helkaklat badrum med duschvägg, kombimaskin (tvätt/tork), arbetsbänk, förvaring och dimbar belysning\n    •    Ekparkett i hela lägenheten\n    •    Förråd i hallen\n    •    Balkong \n\nOm området – Karlastaden (Lindholmen)\nPerfekt läge – centralt men lugnt. Färja till Stenpiren tar 10 min, buss till Centralstationen 10 min.\nNy stadsdel som växer snabbt med restauranger, kontor, butiker och service runt hörnet.\n\nBekvämligheter i huset:\n    •    STC gym\n    •    Garage\n    •    Pizzeria\n\nEl,vatten och avgift för internet tillkommer. \n\nVälkommen!\n\n\n\nBrf Norrsken, Karlastaden\n\nBright and well-planned 1-bedroom apartment (55 sqm) with open layout between kitchen and living room, high ceilings (2.7 m), and a balcony. Located on the 4th floor of a newly built building with a gym, garage, and pizzeria in the same complex.\n\nDetails:\n    •    Marbodal kitchen with light grey cabinets and concrete-style countertop\n    •    Induction cooktop, built-in microwave, integrated dishwasher, stainless steel appliances\n    •    Bedroom with sliding door wardrobe\n    •    Fully tiled bathroom with glass shower wall, washer/dryer combo, worktop and storage, dimmable spotlights\n    •    Oak parquet flooring throughout\n    •    Storage room in the hallway\n    •    Balcony with space for outdoor seating\n\nAbout the area – Karlastaden (Lindholmen)\nPerfect location – quiet yet central. 10 minutes by ferry to Stenpiren, 10 minutes by bus to Central Station.\nA new and growing neighborhood with restaurants, offices, shops, and everyday services just around the corner.\n\nBuilding amenities:\n    •    STC gym\n    •    Garage\n    •    Pizzeria\n\nElectricity, water, and internet are charged separately\n\nWelcome!",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 55.0,
+    "rent": 13000,
+    "floor": 0,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Parkgatan, Göteborg",
     "url": "https://qasa.com/p/1522005",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M90PG3H2QYN3VDPB289YVC5N.png",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": null,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Basilikagatan 8, Angered",
-    "url": "https://qasa.com/p/1521761",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/234614b6c099db3c1301bc05e4db9cf84055ce82f8f081b98738db64491e2687.jpg",
-    "description": "Hyresrätter i Gårdsten precis utanför Göteborg. I etapp 1 uppför vi två byggnader om två plan och totalt kommer det finnas 24 hyreslägenheter fördelade på 2 och 4 rum och kök. I samtliga lägenheter får du ett boende som håller hög standard såväl inomhus som utomhus. Vi har en öppen planlösning mellan kök och vardagsrum.\n\nKöket är ett vitt kvalitetskök från Vedum, självklart utrustat med diskmaskin och inbyggd mikro. Köket har en grå stenbänksskiva som även utgör stänkskyddet upp på väggen i anslutning till bänksskivan. I det helkaklade badrummet finns det tvättmaskin och torktumlare. Ett boende som erbjuder det lilla extra.\n",
-    "district": "Angered",
-    "rooms": 2.0,
-    "area_m2": 54.0,
-    "rent": 11995,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Kvillepiren, Göteborg",
-    "url": "https://qasa.com/p/1156571",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/88b3381c7ce58c09a89fc0b50302cd95b4dfa7f01084995c716e0f3f7a1ef476.jpg",
-    "description": "Precis intill vattnet och bara minuter från city ligger Waterfront Cabins. Vi erbjuder fullt utrustade studios på Kvillepiren – för dig, oavsett vem du är eller vad du behöver. Vi finns här genom livets olika faser och erbjuder både korta och längre vistelser. Det är smart, flexibelt och bekvämt.\n\nSöker du boende i höst? Priser från endast 9000 kr/månad\n\nSamtliga studios är stilfullt möblerade, med ett fullt utrustat kök, rymligt badrum, kombinerad tvätt- och torkmaskin, sköna sängar och snabbt Wi-Fi. Kostnader för el, värme, AC och vattenförbrukning ingår självklart i vistelsen. Dessutom har vi personal på plats dygnet runt om du har frågor eller behöver hjälp. Det är vad vi kallar all-inclusive.\n\nDeposition och administrationsavgift tillkommer.\n\nVi vill att det ska vara både enkelt och bekvämt att välja Waterfront Cabins!\n\nVälkommen!\n(OBS: Bilderna är exempelbilder på hur en studiotyp kan se ut.)",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 34.0,
-    "rent": 9052,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-04T15:54:57+00:00", "clock": "15:54:57"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-04T23:00:04+00:00", "clock": "23:00:04"};
