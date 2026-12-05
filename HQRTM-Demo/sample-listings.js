@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Baldersgatan, Göteborg",
+    "url": "https://qasa.com/p/1501375",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M6PSFFRH0KPWXDTA60ZZQY74.jpg",
+    "description": "1 möblerat rum (20m2) uthyres i befintlig fyra på 120 m2, centralt belägen, till 1 person.\nDelat badrum och kök. Bredband, vatten och värme ingår. Elkostnad tillkommer. \nBra kommunikationer till övriga områden i Göteborg. \nDeposition på en månadshyra krävs.\nThis object is only rented to 1 person.\n",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 20.0,
+    "rent": 5800,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Rösebergsgatan , Göteborg",
     "url": "https://qasa.com/p/1522210",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M91K97Q5ANK45495HBCDH90F.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Halvegårdsvägen, Säve",
-    "url": "https://qasa.com/p/1501063",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M6NYK8YD736FDQGG7KY6X6V1.jpg",
-    "description": "VI hyr nu ut en 3,5a på ca 90kvm i Säve, Göteborg.\nÖppen planlösning med högt i tak, två balkonger, två stora sovrum, ett badrum, walk in closet/förråd samt egen trappa ner. Parkering ingår samt busshållsplats precis utanför. \n\nLägenheten är belägen på andra våningen i ett hus med garage i markplan.\n\nLägenheten är belägen nära Torslanda (Volvo/Novo Enery) ca 10min.\nGöteborgs hamn/logistikparker ca 12-15min.\nCentrala Göteborg ca 20min.\n\nÄr ert företag eller du i behov av boende, eller känner någon som söker? Tveka inte att skicka ett meddelande för mer information. ",
-    "district": "Säve",
-    "rooms": 3.5,
-    "area_m2": 90.0,
-    "rent": 17000,
-    "floor": 0,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-04T23:00:04+00:00", "clock": "23:00:04"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-05T04:12:46+00:00", "clock": "04:12:46"};
