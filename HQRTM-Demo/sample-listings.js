@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Tredje Långgatan, Göteborg",
+    "url": "https://qasa.com/p/1522713",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M948PJRKP7WY8YS3NXNM7K72.jpg",
+    "description": "Välkommen till en stilren och yteffektiv 1,5:a om 34 kvm (byggår 2024) högt upp på våning 7 av 8. Här bor du i ett lugnt och modernt gårdshus med hiss, samtidigt som du har Linnéstadens och Långgatornas rika utbud av restauranger, kaféer och barer precis utanför porten.\n\nPlanlösning & utrustning\nLägenheten hyrs ut möblerad och har en smart planlösning med generös takhöjd och stora fönster som ger ett fint ljusinsläpp. Den har en tydlig sovalkov/avskild sovdel med plats för dubbelsäng samt en öppen och social yta mellan kök och vardagsrum. Köket är fullt utrustat med diskmaskin, och i det helkaklade badrummet finns kombimaskin (tvätt/tork).\n\nOmråde & kommunikationer\nLäget är oslagbart med gångavstånd till både grönområdena i Slottsskogen och mysiga kvarter i Haga. Runt hörnet ligger Järntorget, Prinsgatan och Masthuggstorget med spårvagnar och bussar som snabbt tar dig till centralstationen, Chalmers, Handelshögskolan och resten av stan.\n\nPraktisk info\n• Möblering: Hyrs ut fullt möblerad.\n• I hyran ingår: Bredband. Kostnad för el, varmvatten och värme tillkommer och debiteras efter faktisk förbrukning.\n• Anledning till uthyrning: Hyr ut bostaden då jag ska iväg på en längre resa.\nHör gärna av dig med en kort presentation om dig själv, vad du sysslar med och önskat inflyttningsdatum!\n",
+    "district": "Göteborg",
+    "rooms": 1.5,
+    "area_m2": 34.0,
+    "rent": 16000,
+    "floor": 7,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Majvivsgatan, Göteborg",
+    "url": "https://qasa.com/p/1522777",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M959179QT9R024AK8TFSH3R2.jpg",
+    "description": "en välplanerad genomgångslägenhet med balkong i härligt västerläge och med trappa ner till den grönskande innergården. Smakfullt renoverat kök från Kvik där materialvalen noggrant valts ut. Renoverat badrum i tidlösa och stilrena toner med skön golvvärme. Utöver detta präglas bostaden av ljusa ytskikt, bra förvaring genom både klädkammare och källarförråd. Genom föreningen har du tillgång till tvättstuga, grillplats och parkering. Vidare finns mycket gratisparkeringar i området.\n\nPå Majvivsgatan bor du på en lugn gata i ett grönskande villaområde, samtidigt som man har närhet till stadens puls. Läget ligger mitt på centrala Hisingen i expansiva Kvillebäcken med närhet till mysiga caféer, restauranger, butiker, gym, saluhall m.m. För den utan bil stannar 17-bussen alldeles i närheten och på promenadavstånd finns kollektivtrafikknutpunkterna Hjalmar Brantingsplatsen samt Vågmästarplatsen som tar dig vidare till centrum på ca 5 minuter.",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 50.0,
+    "rent": 12600,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Sjögräsvägen, Torslanda",
     "url": "https://qasa.com/p/1522631",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M93PH42M0NGVG7NDF4YCCYPJ.jpg",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Bratteråsgatan, Göteborg",
-    "url": "https://qasa.com/p/1522530",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M939J5M19XX3RVF8K73318WR.jpg",
-    "description": "Bratteråsgata, Göteborg\nLägenhet\n\n/\n\n1.5 rum\n\n/\n\n40 m²\n\nmöblerat enligt bilden\n\n\n\nHej, Hyr ut en möblerad 1.5 med sovalkov på ca.40 kv i populära Eriksberg med stor balkong. Lägenheten är ljus och smakfull samt inredd med fingertoppskänsla, Ett bekymmersfritt boende mitt i fina området och ändå nära till naturen och vattnet mitt i stan. Helt ny lägenhet i Eriksberg. Uthyrning börjar omgående, ett år med chans till förlängning. Lägenheten är på våning 2 . Lägenheten har alla bekvämligheter så som egen tvättmaskin och diskmaskin och cykelrum, . Eriksberg är ett av de bästa områden i Göteborg. Från Eriksberg tar du dig lätt med buss, hållplatsen nära lägenheten som kommer så ofta till stan på några minuter. Eriksberg är ett av de bästa områden i Göteborg Det finns Ica , coop och allt som man behöver i närheten. Du är skuldfri med bra inkomst. Jag kommer träffa seriösa intressenter personligen då jag är väldigt mån om att rätt person hyr lägenheten. Deposition på två månadshyror. , allt tv och internet ,..ingår. Lägenheten passar till 2 personer, men helst är jag ute efter bara 1 person, går bra för 2 personer också.\n\nBekvämligheter\nBalkong\n\nCykelrum\n\nDiskmaskin\n\nHiss\n\nFrys\n\nKylskåp\n\nInternet\n\nUgn\n\nÅtervinningsrum\n\nEgen dusch\n\nSpis\n\nTV\n\n\n\n\n\n\n\n",
-    "district": "Göteborg",
-    "rooms": 1.5,
-    "area_m2": 40.0,
-    "rent": 12500,
-    "floor": 2,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Fabelgatan, Hisings Backa",
-    "url": "https://qasa.com/p/1522510",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M937WXGDF38V2J452P8SVNW7.jpg",
-    "description": "Mycket fint radhus i toppläge, endast 7min med buss till centrala stan, hyrs ut omöblerad 1år med eventuell möjlighet till förlängning.\n\nTotalt 4 rum och kök, 2 toaletter med bad/dusch och en fin uteplats.\n\nHuset helrenoverades 2014 och i Juni 2021 totalrenoverades båda badrummen till ny standard (kakel/klinkers, badkar/dusch).\n\nMycket nära till förskola, skola, butik och natur.  \n\nBusstationen är endast 3min gångväg bort, där var femte minut avgår en buss som tar Er till centrala stan på 7min). \n\nHyra 21.500:-/månad inkl värme, vatten, sophämtning & internet. \nEndast Hushållsel tillkommer. \n\nUthyres ett år med eventuell möjlighet till förlängning.",
-    "district": "Hisings Backa",
-    "rooms": 4.0,
-    "area_m2": 104.0,
-    "rent": 21500,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-06T02:33:54+00:00", "clock": "02:33:54"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-06T10:50:33+00:00", "clock": "10:50:33"};
