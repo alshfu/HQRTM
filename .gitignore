@@ -28,3 +28,15 @@ Thumbs.db
 # --- Frontend build (när det dyker upp) ---
 node_modules/
 frontend-build/dist/
+
+# --- backup baseline ---
+*.pyc
+.gradle/
+.dart_tool/
+.pio/
+target/
+Pods/
+DerivedData/
+.next/
+coverage/
+*.log
