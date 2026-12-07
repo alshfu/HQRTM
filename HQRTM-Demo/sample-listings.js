@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Brödragatan, Göteborg",
+    "url": "https://qasa.com/p/1438611",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/f902aab2f5f9a07ddb6eb9a181d17bed93d30f17388fd5aa669b542380928ac0.jpg",
+    "description": "Rum med egen hall och toalett inkl dusch i gammal villa med stor trädgård lugn miljö nära centrala staden, våning 1. Egen ingång. Kokmöjligheter i separat källarrum med tillgång till kyl, liten fryslåda, tvättmaskin. Uteplats. Internet. Bra kommunikationer, spårvagn, buss.",
+    "district": "Göteborg",
+    "rooms": 1.5,
+    "area_m2": 20.0,
+    "rent": 5000,
+    "floor": 1,
+    "has_balcony": true,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Tredje Långgatan, Göteborg",
+    "url": "https://qasa.com/p/1523218",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M97M29BV93GE9N9PHQY0C1K5.png",
+    "description": "Nybyggd lägenhet mitt i Linnéstaden, nära till Järntorget och kollektivtrafik.\n\nAllt ingår i hyran såsom el, bredband, möbler, köksinredning. \n\nUthyres 6 månader pga jobb på annan ort.\n\nMvh\nMathias ",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 25.0,
+    "rent": 14000,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Kristinehöjdsgatan 8, Göteborg",
     "url": "https://qasa.com/p/1523195",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/1831696ee76055edccefcd3f1199c985d1c98970e8f895a839149acb6555d21a.png",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": null,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Östra Trulsegårdsvägen, Torslanda",
-    "url": "https://qasa.com/p/1523056",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M965JEF0X3CDK316EE5Q3PYP.jpg",
-    "description": "Uthyrning av lägenhet i villa Björlanda/ Torslanda\nLägenhet uthyres på 75m2 i villa. Ett populärt lugnt, tryggt och barnvänligt område i natursköna Björlanda. Lägenheten uthyres till en familj på max 3 personer.\nAvstånd:\nFörskola och skola med gångavstånd.\nAvstånd till bussförbindelser 100 m, livsmedelsaffär 800m samt cykelavstånd till havet.\nMed bil når du centrala Göteborg på 10 min och med buss c:a 20 min. \nBeskrivning\nVillan är byggd 2015.\nLägenheten har 2 sovrum, kök, vardagsrum sam 1 badrum och ett utomhusförråd.\nEgen uteplats med grillmöjligheter.\nLägenheten kan också vara lämplig för mindre verksamhet typ kontor (75m2).\nUppvärmning med värmepump och därmed låga elkostnader.\nBredband finns.\nKall-hyra 10500 kr .\nTillträde snarast eller efter överenskommelse\n\nTibor och Liselott Vaspöri\n\n",
-    "district": "Torslanda",
-    "rooms": 3.0,
-    "area_m2": 75.0,
-    "rent": 10500,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Badvädersgatan, Göteborg",
-    "url": "https://qasa.com/p/1522967",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M95XSDDMPM0MGPAAMB2G95WN.jpg",
-    "description": "Mysig trea, med inglasad balkong med sol hela eftermiddagen.\nVälplanerad trea med full möblering, samt allt man behöver ha i ett hem. \nKommer finnas tre sängar, samt bäddsoffa, och övriga möbler i lägenheten. \n\nNära till spårvagnen, samt t mataffär, skola mm",
-    "district": "Göteborg",
-    "rooms": 3.0,
-    "area_m2": 67.0,
-    "rent": 13700,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-07T01:03:32+00:00", "clock": "01:03:32"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-07T09:43:59+00:00", "clock": "09:43:59"};
