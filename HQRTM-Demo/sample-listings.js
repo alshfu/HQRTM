@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Hökällans väg, Hisings Backa",
+    "url": "https://qasa.com/p/1523941",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M9941XTR128SWD8KV9WVX9GA.jpg",
+    "description": "Välkommen till Hökällans väg, Hisings Backa\nLångtidsuthyrning av en nyrenoverad lägenhet i källaren i familjehus på 33 m2.\n\nDen nyrenoverade lägenheten ligger på källarvåningen i ett familjehus i Lillhagsparken, Hisingen. Lägenheten har egen ingång samt är helt nyrenoverat. Lägenheten hyrs möblerat med soffbord, bäddsoffa, barbord, barstolar, rymlig garderob, tvättmaskin, mikrovågsugn samt enkla köksredskap.\n\nVi söker en skötsam hyresgäst som planerar att hyra under en längre tid.\n\nLägenheten sitter ihop med ett familjehus vilket innebär att vi bor tätt inpå varandra därför söker vi någon som är skötsam och tänker på ljudnivån. \n\nI hyran ingår: en del möbler, vatten, värme, sophantering, parkering, elnät, elförbrukning, internet (finns ingen fiber i nyläget utan delar hushållets egna mobila nät). \n\nDet är golvvärme i hela lägenheten inklusive kök, badrum, rum. \n\nDet går en buss till Backaplan eller till Svingeln från bostaden ",
+    "district": "Hisings Backa",
+    "rooms": 1.0,
+    "area_m2": 33.0,
+    "rent": 6500,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Rundbäcksgatan, Göteborg",
+    "url": "https://qasa.com/p/1524022",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M9A2S6XAWGNKH4T1QXW4YXFN.jpg",
+    "description": "Kvadratsmart 1:à på 38.5 kvm med öppen planlösning och sovalkov. Fastighetens byggår 2013. \n*Mycket ljusinsläpp och balkong i söderläge. \n*Badrum utrustad med kombinerad tvättmaskin/torktumlare. \n*Fullt utrustat kök (inkl diskmaskin)\n*Goda förvaringsmöjligheter i garderober och eget förråd i källaren. \n*Bredband & TV via Fiber\n\nBostaden ligger i ett nybyggt lugnt område men med omedelbar närhet till stad och natur. Optimal kommunikation som smidigt kan ta er runt övriga Göteborg. Bostaden ligger ett stenkast från Hjalmar Brantingsplatsen vilket kan ta dig till Göteborgs centralstation på 5 minuter.\n\nStort utbud av affärer och restauranger i området. \n\nI avgiften ingår el, bredband, värme och vatten.\nBostaden hyrs ut på grund av studier på annan ort.",
+    "district": "Göteborg",
+    "rooms": 1.5,
+    "area_m2": 39.0,
+    "rent": 11000,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Toppsegelsgatan, Göteborg",
     "url": "https://qasa.com/p/1523962",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M9965BJWAC02XX70PFZ8E96G.png",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Topasgatan, Västra Frölunda",
-    "url": "https://qasa.com/p/1523953",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M994VXTYJHH4J1YGXF5ZN177.jpg",
-    "description": "TILLTRÄDE OMGÅENDE SKRIV FÖR VISNING \n\nVi hyr ut en rymlig och trivsam 3:a på 70 kvm med ett bra läge nära Frölunda Torg.\n\nLägenheten ligger på våning 1 av 3 (en trappa upp). Fastigheten saknar hiss. Lägenheten är byggd på 1970-talet och har enklare standard. Den har generösa ytor och en inglasad balkong. I badrummet finns ett nytt badkar och nytt fräscht badrumsgolv. Finns även torkskåp.\n\nDet finns gemensam tvättstuga i fastigheten. Lägenheten saknar diskmaskin.\n\nLäget är mycket bra med endast cirka 5–6 minuters promenad till närmaste spårvagnshållplats. Frölunda Torg ligger på bekvämt avstånd och erbjuder ett stort utbud av butiker, restauranger, caféer, mataffärer och annan service.\n\nEn rymlig lägenhet med inglasad balkong och närhet till både shopping, service och goda kommunikationer.\n\n12.500 SEK är kallhyra el tillkommer! \n\nEn månadshyra som deposition. ",
-    "district": "Västra Frölunda",
-    "rooms": 3.0,
-    "area_m2": 70.0,
-    "rent": 12500,
-    "floor": 1,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Ekehöjdsgatan, Västra Frölunda",
-    "url": "https://qasa.com/p/1523844",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M98TXECX5MR8VKZ6674SV0GZ.png",
-    "description": "Nyrenoverat boende i mysiga Ekebäck (villaområde strax utanför Majorna). \n\nVi är en familj som hyr ut två möblerade rum i en separat lägenhetsdel av vår villa med egen ingång, badrum och kök (du delar alltså lägenheten med en annan tjej).\n\nUteplats med utemöbler och härlig kvällssol ingår. \n\nEn stor tvättstuga med allt som behövs finns i separat del av huset, den har en egen ingång och delas med oss i familjen.\n\nDet är enkelt att ta sig in till centrum med kollektivtrafik eller cykel och det är nära till både buss och spårvagn. Närmsta hållplatser är Kungssten och Tolvskillingsgatan. \nDu kommer också  enkelt ut till havet till Långedrag eller Nya varvet.\nGångavstånd till Majorna. \n\nStor mataffär finns inom 15 min gångväg.\n \n\nVälkomna! \n",
-    "district": "Västra Frölunda",
-    "rooms": 1.0,
-    "area_m2": 20.0,
-    "rent": 5475,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-07T23:21:06+00:00", "clock": "23:21:06"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-08T08:22:00+00:00", "clock": "08:22:00"};
