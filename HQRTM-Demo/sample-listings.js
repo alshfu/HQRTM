@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Bronsåldersgatan, Västra Frölunda",
+    "url": "https://qasa.com/p/1530482",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA2XA0DB72HCTHZQ6DYCNGP0.jpg",
+    "description": "Möblerad lägenhet uthyres i Västra Frölunda.\n\n38kvm 1rok\nVid Opaltorget, Tynnered\nHållplats fem minuter promenad från lägenhet\nIngår vatten och värme\nEl och internet separat (vi kan lägga till det på hyran månadsvis)\nMycket naturligt ljus\nSeparat kök\nTillgänglig från 1 Feb (åtminstone 6 månader med chans till förlängning)\n\nPris: 6392:- /månad",
+    "district": "Västra Frölunda",
+    "rooms": 1.0,
+    "area_m2": 38.0,
+    "rent": 6392,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Kavaljersgatan, Hisings Backa",
+    "url": "https://qasa.com/p/1530313",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA27ZBVY7W2PF1W1QJ6KCTAV.png",
+    "description": "Möjlighet att hyra utan deposition via Samtrygg. Boka visning kostnadsfritt via länken nedan.\n\nKopiera länken till din webbläsare:\nhttps://www.samtrygg.se/object/fzegoahgb9wyt20hgsqp/vastra-gotaland/hisings-backa/kavaljersgatan-8/2-rok?utm_source=blocket&utm_medium=referral\n\nPå Samtrygg ser du alla bilder och kan ställa dina frågor direkt till oss. Vi hjälper dig gärna! Skapa ett gratis konto och boka visning på några minuter.\n\nOm bostaden:\nVälkommen till en ljus och rymlig 2-rumslägenhet om 65 kvm på våning 1 i Hisings Backa. Lägenheten är delvis möblerad och ger en bekväm vardag med bland annat dusch, kök samt tvättmaskin.\r\n\r\nLäget i Kavaljersgatan gör det enkelt att nå service och vardagsnära behov. Här bor du med goda kommunikationer, i närheten av skolor samt parker och grönområden för promenader.\r\n\r\nStor möjlighet att förlänga.",
+    "district": "Hisings Backa",
+    "rooms": 2.0,
+    "area_m2": 65.0,
+    "rent": 11279,
+    "floor": 1,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Kobergsgatan, Göteborg",
     "url": "https://qasa.com/p/1530399",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA2EB81ZQYCPNY4CNK5E4MSC.jpg",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Fänriksgatan, Göteborg",
-    "url": "https://qasa.com/p/1530277",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA25G92V4KSNVEH46P23VQZV.jpg",
-    "description": "Privat rum uthyres – Centrala Göteborg (5–9 min från Centralstationen)\nTillgängligt från 1 mars; Korttidsboende välkomnas, med möjlighet till förlängning!\n\nJag hyr ut ett ljust och bekvämt privat rum 20 kvm i (en 51 kvm stor lägenhet med 2 rum) samt en extra walk-in-closet, belägen i ett lugnt och grönskande område mellan Gamlestaden och Bellevue.\n\nLäge & Kommunikationer\nLägenheten har mycket goda kommunikationer:\nEndast 5–9 minuter till Göteborgs Centralstation\nBuss 21 stannar precis utanför och går var 4–5 minut\nSpårvagnslinjerna 6, 7 och 11 ligger bara 2 minuters promenad bort\n\nTrots det centrala läget är området lugnt och nära naturen, vilket gör det till en mycket trivsam plats att bo på.\n\nLägenheten & Gemensamma utrymmen;\n\nLjus lägenhet med öppen planlösning mellan kök och vardagsrum\nRymlig uteplats/balkong, perfekt för avkoppling\nHelt nytt IKEA-kök med gott om förvaring och arbetsytor\nKyl och frys\nDiskmaskin\nUgn och köksfläkt\nInbyggd mikrovågsugn\nHelkaklat badrum med dusch, toalett, handfat och spegelskåp\nTvättstuga i källaren\n\nRummet Möblerat med:\n160 cm Carpediem säng\nGarderober för klädförvaring\nMatbord\nLjust rum med vita väggar och fint golv\n\nHyra & Praktisk information\nMånadshyra: 7500 SEK\n\nI hyran ingår:\nVärme\nVatten\nInternet\nTV-abonnemang (Bernhoff)\n\nVem jag söker;\nJag söker en trevlig, ansvarsfull och respektfull hyresgäst – student eller arbetande – som:\n\nBetalar hyran i tid,\nRespekterar gemensamma utrymmen och grannar,\nEtt skriftligt kontrakt kommer att upprättas för trygghet för båda parter.\n\nTveka inte att mejla mig om du har några frågor eller vill boka en visning.\nJag berättar gärna mer!\n\nMvh\nD Bhuian\n\n",
-    "district": "Göteborg",
-    "rooms": 2.5,
-    "area_m2": 51.0,
-    "rent": 7500,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Danska Vägen 65D, Göteborg",
-    "url": "https://qasa.com/p/1530316",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/805ac5ccf04644dd48fbee3d3fe0923152bd749f2fcb2cfa510f556fb59ee4b4.jpg",
-    "description": "En trevlig 4 ROK på våning 4 med balkong.\n\nLägenheten är förberedd för diskmaskin, tvättmaskin och torktumlare.\n\nI fastigheten finns hiss och möjlighet att hyra garageplats.\n\nInflyttning 2027-03-01.",
-    "district": "Göteborg",
-    "rooms": 4.0,
-    "area_m2": 84.0,
-    "rent": 15325,
-    "floor": 4,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-17T18:36:31+00:00", "clock": "18:36:31"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-17T22:28:38+00:00", "clock": "22:28:38"};
