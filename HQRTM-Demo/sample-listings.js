@@ -51,7 +51,7 @@ window.HQRTM_SAMPLE = [
     "title": "Gerrebacken, Göteborg",
     "url": "https://qasa.com/p/1505452",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M75NGX5V32ZKN2PZBQK5XZS4.jpg",
-    "description": "Bo i en modern \"minivilla\" med egen trädgård (inkl. altan) och uppfart.\nDelvis möblerad, huset är fullutrustad med vitvaror inkl. diskmaskin & tvättmaskin. \nBra läge i ett naturnära område, Svankällan (Hisings-Kärra). \nI närområdet finns Kärra centrum med ICA och dylikt, god busskommunikation finns.\n\nSöker hyresgäst(er)/företag som:\n- har stabil inkomst.\n- inte har betalningsanmärkningar.\n- är rök, barn- och djurfria.\n\nUthyres enl. överenskommelse  (helst längre period).\n\nI hyran ingår: Vatten, värme, el, internet, parkering & sophämtning.\n\nAll kommunikation sker här.",
+    "description": "Bo i en nybyggd modern \"minivilla\" om 35m2 (inkl. loft), egen trädgård (inkl. altan), uthyres fr.o.m. 2027-01-02.\nHuset är fullutrustad med vitvaror inkl. diskmaskin & tvättmaskin. \nBra läge i ett naturnära område, Svankällan (Hisings-Kärra). \nI närområdet finns Kärra centrum med ICA och dylikt, god busskommunikation finns.\nLuftig öppen planlösning, ljusinsläpp från 3 olika väderstreck. Egen trädgård med altan i söderläge inramad av thujahäck som tar bort insyn, ny asfalterad uppfart.\n\nSöker hyresgäst(er)/företag som:\n- har stabil inkomst.\n- inte har betalningsanmärkningar.\n- är rök, barn- och djurfria.\n\nUthyres fr.o.m. 2027-01-02 samt i längre period.\n\nI hyran ingår: Vatten, värme, el, internet (1000 Mbit/s), parkering & sophämtning.",
     "district": "Göteborg",
     "rooms": 1.5,
     "area_m2": 35.0,
@@ -107,4 +107,4 @@ window.HQRTM_SAMPLE = [
     "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-17T00:23:04+00:00", "clock": "00:23:04"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-17T06:19:09+00:00", "clock": "06:19:09"};
