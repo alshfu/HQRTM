@@ -3,6 +3,81 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Leråkersgatan, Göteborg",
+    "url": "https://qasa.com/p/1491621",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7G5317E1Z5XH4CNHYRTZVM.jpg",
+    "description": "Fräsch och nybyggd 1:a med sovalkov (35 kvm) på 4:e våningen i Alpha Backaplan-byggnaden, precis ovanför Coop Saluhallen och strax utanför hållplatsen Tingstadsvass. Väldigt välplanerad med gott om förvaring, nordvästlig riktning med utsikt över Backaplan, hiss och rökfritt hus. Smidiga förbindelser in till centrala Göteborg (ca 8 min till Brunnsparken och 1 min till Hjalmar Brantingsplatsen med bl.a. buss 18). Inflyttning så fort som hyresvärden Skandia godkänner.\n\nÅker till Mexiko i 1-2 år från januari 2027, så jag söker någon som vill bo bra och ta hand om hemmet under tiden.\n\nMöbler som ingår: 160 cm säng med förvaring, soffa, stolar, bokhylla och byrå.\n\nBra att veta: Matbord ingår inte.\n\nHyra & villkor:\n\nGrundhyra: 8 670 kr/mån + 15 % möbleringstillägg = 9 971 kr/mån (värme, kallvatten och varmvatten ingår).\n\nEl: Debiteras som schablon / ytterligare månadsavgift (ca 460–500 kr/mån baserat på vinterfakturor, ofta lägre övriga månader) med avstämning mot faktisk förbrukning.\n\nBredband: Ingår inte (jag har inte haft fast bredband i lägenheten); ordnas vid behov av hyresgästen.\n\nSkandia Fastigheter är en trygg och bra hyresvärd. Andrahandsuthyrning sker efter godkännande av Skandia Fastigheter och Qasa (planerad start januari 2027, ca 1-2år).",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 35.0,
+    "rent": 9971,
+    "floor": 4,
+    "has_balcony": null,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Bergstigen, Askim",
+    "url": "https://qasa.com/p/1531342",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7CT612WTB8MXT2JNHNM0Z8.jpg",
+    "description": "En del av en villa som ligger i Askim området med fin utsikt. Helt nytt renoverat , 3 sovrum, 2 badrum, kök och ett vardagsrum med härlig utsikt . ",
+    "district": "Askim",
+    "rooms": 4.0,
+    "area_m2": 110.0,
+    "rent": 20000,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Blåsippsgatan, Göteborg",
+    "url": "https://qasa.com/p/1382768",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8R7X4ZDCYWX8Z82FKANAHWT.jpg",
+    "description": "Stort dubbelrum rum centralt i Göteborg.  10 minuter från centralstationen.  Wi-fi 1000 Mbit fiber stabil anslutning.  En underbar delad lägenhet med stort vardagsrum och kök med matplats samt stor terrass. Lägenheten är belägen i ett lugnt och bra område med bra kommunikationer och närhet till Liseberg, centrum, backaplan, Lindholmen och älvstranden samt Volvo. Gratis parkering. Lidl samt restauranger på gångavstånd. Kabel-TV, Värme, Vatten, sopor, samt elabonnemang och parkering ingår i hyran. Luftig och ljus nyrenoverad lägenhet med öppen planlösning i ett lugnt och härligt villaområde med närhet till  allt. Lägenheten ligger mycket centralt och det  är gångavstånd till både Backaplan, centrum samt till härliga grönområden.  Nära till både buss och spårvagn. Strövområden runt knuten.  Perfekt studentrum.  \n\nThis double room is like your own studio appartment with big kitchen and living room and two bedrooms and Office.  Central location with good communications in a safe calm area. Big parks nearby. I am happy to show it to you👍 The rent includes TV, heating, water, garbage, and parking. Perfect student room close to Lindholmen.",
+    "district": "Göteborg",
+    "rooms": 1.5,
+    "area_m2": 15.0,
+    "rent": 6000,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Katjas Gata, Hisings Backa",
+    "url": "https://qasa.com/p/1531345",
+    "image_url": null,
+    "description": "10 kvadratmeter rum\nI hyran ingår användning av kök badrum vardagsrum samt sovrum.\nJag hyr ut då jag bor själv i lägenhet men har flera rum tillgängliga.\nNå mig på 07048041",
+    "district": "Hisings Backa",
+    "rooms": 1.0,
+    "area_m2": 10.0,
+    "rent": 5000,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Steglitsegatan , Göteborg",
+    "url": "https://qasa.com/p/1531317",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7AFPCMES4ZGXN889SXPQK0.jpg",
+    "description": "Nu finns möjlighet att hyra en trevlig lägenhet om 1 rum och kök i villa med öppen planlösning . 30 kv. m. \nBostaden ligger i ett lugnt och omtyckt villaområde med nära till  grönområden.\nEgen ingång\nMöblerad\nTillsvidare\nBottenvåning\nDeposition:   1 månadshyra\nHyra  6000+500 Värme, vatten, el\nbredband/TV ingår inte\nLedig från 15 januari\n\nJag söker en skötsam, rök- och djurfri hyresgäst med ordnad ekonomi (fast inkomst eller studiemedel). Skriv gärna några rader om dig själv, vad du sysslar med och hur länge du önskar hyra så hör jag av mig för visning!",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 30.0,
+    "rent": 6000,
+    "floor": 0,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Vindragaregatan, Göteborg",
     "url": "https://qasa.com/p/1531286",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA72YA25A9EGG1THV74WY09W.jpg",
@@ -30,81 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Bratteråsgatan, Göteborg",
-    "url": "https://qasa.com/p/1531034",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA4Y773Z8FVAGKFY6DJ53M2E.jpg",
-    "description": "Bratteråsgata, Göteborg\nLägenhet\n\n/\n\n1.5 rum\n\n/\n\n40 m²\n\nmöblerat enligt bilden\n\n\n\nHej, Hyr ut en möblerad 1.5 med sovalkov på ca.40 kv i populära Eriksberg med stor balkong. Lägenheten är ljus och smakfull samt inredd med fingertoppskänsla, Ett bekymmersfritt boende mitt i fina området och ändå nära till naturen och vattnet mitt i stan. Helt ny lägenhet i Eriksberg. Uthyrning börjar omgående, ett år med chans till förlängning. Lägenheten är på våning 2 . Lägenheten har alla bekvämligheter så som egen tvättmaskin och diskmaskin och cykelrum, . Eriksberg är ett av de bästa områden i Göteborg. Från Eriksberg tar du dig lätt med buss, hållplatsen nära lägenheten som kommer så ofta till stan på några minuter. Eriksberg är ett av de bästa områden i Göteborg Det finns Ica , coop och allt som man behöver i närheten. Du är skuldfri med bra inkomst. Jag kommer träffa seriösa intressenter personligen då jag är väldigt mån om att rätt person hyr lägenheten. Deposition på två månadshyror. , allt tv och internet ,..ingår. Lägenheten passar till 2 personer, men helst är jag ute efter bara 1 person, går bra för 2 personer också.\n\nBekvämligheter\nBalkong\n\nCykelrum\n\nDiskmaskin\n\nHiss\n\nFrys\n\nKylskåp\n\nInternet\n\nUgn\n\nÅtervinningsrum\n\nEgen dusch\n\nSpis\n\nTV\n\n\n\n\n\n\n\n",
-    "district": "Göteborg",
-    "rooms": 1.5,
-    "area_m2": 40.0,
-    "rent": 12500,
-    "floor": 2,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Blidvädersgatan 48, Göteborg",
-    "url": "https://qasa.com/p/1531043",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/2d126871e040f0f476576e920fa12ba065dd12b1fc15a34f15a5f5636e8cea09.jpg",
-    "description": "OBS! Lägenheten hyrs ut genom en planritning. \n\n*Ingen fysisk visning*\n\nOM LÄGENHETEN\nVälkommen till denna tvåa! Modernt kök med ljusa vitvaror förberett för diskmaskin. Genomgående trägolv i lägenheten. Helkaklat badrum förberett för tvättmaskin. Lägenheten har totalrenoverats år 2021. \n \nPARKERING\nFör att göra en intresseanmälan eller teckna avtal på en ledig parkeringsplats behöver du ha ett konto på Mina sidor. Du hittar alla våra lediga parkeringsplatser på vår hemsida willhem.se/parkering\n\nÖVRIGT\nHyran inkluderar värme och vatten. El, bredband och hemförsäkring tecknas separat av hyresgästen. Förråd finns. Planlösningen är endast ett exempel, avvikelser kan förekomma.",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 58.0,
-    "rent": 8224,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Körkarlens Gata, Hisings Backa",
-    "url": "https://qasa.com/p/1530643",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA469VV8CVM58FYCWYNR1CY9.jpg",
-    "description": "Lugnt, grönt område med goda kommunikationer. Vardagsrum i anslutning till ett rymligt, fullt utrustat kök med matbord för fem personer. Ett sovrum. En garderob. Fullt utrustat badrum med tvättmaskin. Lägenheten är möblerad. Parkeringsplats i närheten av byggnaden",
-    "district": "Hisings Backa",
-    "rooms": 2.0,
-    "area_m2": 65.0,
-    "rent": 11700,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Karolinernas Gata, Hisings Backa",
-    "url": "https://qasa.com/p/1530865",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA4QMC7B7AMFBVNW6HXQ0AHF.jpg",
-    "description": "2:a på Hisingen uthyres – Brf Blå Staden\n\nFin och välplanerad lägenhet på 64 kvm med 2 rum och balkong, belägen i Brf Blå Staden på Hisingen, nära Selma Lagerlöfs Torg.\n\nLägenheten ligger högst upp i huset och har tillgång till hiss. Balkongen vetter mot den lugna innergården, vilket ger ett trevligt och ostört läge.\n\nI föreningen finns bland annat gym, bastu, biljardrum, gästlägenhet, tvättstuga, hobbyrum, grillplatser och laddplatser för elbil.\n\nI hyran ingår EL, värme, varmvatten, TV (Telia Lagom), IP-telefoni samt bredband 500/500 Mbit.\n\nInflyttning: 15 december\nUthyrningsperiod: 1 år med möjlighet till förlängning.\nRökning: Ej tillåtet.\nHusdjur: Enligt överenskommelse.\n\nHyresgästen ska ha en heltidsanställning och kunna visa upp ett anställningsintyg.",
-    "district": "Hisings Backa",
-    "rooms": 2.0,
-    "area_m2": 64.0,
-    "rent": 10855,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Röseredsvägen, Agnesberg",
-    "url": "https://qasa.com/p/1530806",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA4K2ZE869MPFB7SZQSF3HJ6.jpg",
-    "description": "Trevlig lägenhet i två plan nära Angered centrum\n\nRymlig lägenhet på cirka 90–100 m² med egen entré, belägen i en fristående byggnad på samma tomt som huvudbostaden.\n\nPå bottenvåningen finns kök, badrum, hall och pannrum. På övervåningen finns tre rum med charmigt snedtak och fint ljusinsläpp.\n\nLugnt och naturnära område med grönskande omgivningar och mycket goda kommunikationer.\n\nCirka 250 meter till hållplatsen Gårdstensliden, som trafikeras av busslinjerna 40, 73, 148, 179, X76 och X77. Cirka 800 meter till Angered centrum med butiker, restauranger, service och spårvagnsförbindelser.\n\nPå tomten finns även min hund av rasen amstaff och en katt, som ofta vistas ute på gården. Det är därför viktigt att du trivs med djur.\n\nBoytan är uppskattad.\n",
-    "district": "Agnesberg",
-    "rooms": 3.0,
-    "area_m2": 95.0,
-    "rent": 16000,
-    "floor": 0,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-19T12:59:24+00:00", "clock": "12:59:24"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-19T17:31:20+00:00", "clock": "17:31:20"};
