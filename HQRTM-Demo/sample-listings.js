@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Fjärde Långgatan, Göteborg",
+    "url": "https://qasa.com/p/1265643",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/2b734c4f73f1df05719e9fe20b1fb898d0899737251b8c3f55bd7ccbbfa27554.jpg",
+    "description": "Vi hyr ut ett rum nära allt :-).\n\nRummet är på ca 12m2. (lägenheten är på 100m2) och ligger avskilt Inkl. Säng, skåp, skrivbord, stol, el, värme och internet. Delat kök eget badrum. Tillgång till tvättstuga\nHyra 4800 kr per månad betalas månadsvis i förskott. Uppsägningstid 1 månad\n\nMycket bra läge med gångavstånd till det mesta, Universitet, Chalmers, affärer ,vårdcentral, apotek, gym etc.\nBra kommunikationer med spårvagn 3, 9, 11 och buss.\n\nSvara med: \nNamn\nÅlder\nOm du är Man eller Kvinna\nJobbar eller studerar\nBifoga gärna  din FB, Insta eller Linkedinprofil\n\nHälsningar\nFelicia",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 12.0,
+    "rent": 4800,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Gustavsgatan, Göteborg",
+    "url": "https://qasa.com/p/1531405",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7Q3P26KCHEHHZ1JHPF252R.jpg",
+    "description": "Rymlig tvåa i lugnt område. Egen ingång med uteplats och parkering utanför dörren. Badrummet är utrustat med egen tvättmaskin, gemensam tvättstuga finns även i huset.\n\nDelvis möblerat med soffa, TV-bänk, TV samt matplats för fyra personer. Möblerna kan tas bort om så önskas.\n\nEl, vatten och värme ingår. Internet får hyresgästen själv ordna.\n\nNära buss och spårvagn som tar dig in till centrala Göteborg på 10-15min. Flera mataffärer och restauranger på gångavstånd. Även Systembolaget och gym.\n\nUthyres då jag ska provbo som sambo.",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 58.0,
+    "rent": 11000,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Leråkersgatan, Göteborg",
     "url": "https://qasa.com/p/1491621",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7G5317E1Z5XH4CNHYRTZVM.jpg",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Vindragaregatan, Göteborg",
-    "url": "https://qasa.com/p/1531286",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA72YA25A9EGG1THV74WY09W.jpg",
-    "description": "Ljus och luftig genomgånglägenhet på 2:a våningen med separat kök och hall samt nybyggd balkong i västerläge. Köket är fullt utrustat samt har diskmaskin. Rummet och hallen har nya ljusa golv samt nymålade vita väggar. Sängen är 140cm bred så den passar två personer och är mysigt inbyggd för lite mer avskildhet. Nytt, helkaklat badrum med dusch. \n\n3 minuters promenad till närmsta busshållplats och 7 minuters promenad till knutpunkten Hjalmar Brantingsplatsen. Härifrån tar man sig enkelt till centralstationen med kollektivtrafik på bara 5 minuter. Promenadavstånd till köpcentra, stor matbutik, vårdcentral samt till grönområde och utsiktsplats.\n\nI hyran ingår värme, vatten och internet.\n\nBright and airy dual aspect flat on 1st floor with separate kitchen and hallway and a newbuilt balcony facing west. The kitchen is fully equipped plus has a dishwasher. The room and the hallway have new bright floors and newpainted white walls. The bed is 140cm so can fit two persons and is built in for more privacy. New, tiled bathroom with shower. \n\n3 minutes walk to the nearest bus stop and 7 minutes walk to the junction Hjalmar Brantingsplatsen from where you easily get to the Central staion with public transport in only 5 minutes. Walking distance to shopping malls, large grocery store and medical clinics as well as to green areas and a look out point.\n\nThe rent includes heating, water and internet. ",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 33.0,
-    "rent": 11000,
-    "floor": 2,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Stengetsgatan, Västra Frölunda",
-    "url": "https://qasa.com/p/1531055",
-    "image_url": null,
-    "description": "Möblerat rum om cirka 10 m² i en trea på 74 m² i Västra Frölunda. Jag söker två inneboende som får varsitt privat sovrum och vi blir totalt tre personer i bostaden. Jag bor själv kvar och använder en mindre del av vardagsrummet som min sovplats. Vi delar kök, badrum och övriga gemensamma ytor. Lägenheten har en inglasad balkong och ligger i ett lugnt område med närhet till hav och natur. El, internet och möblering ingår i hyran. Inflyttning 7 januari 2027. Jag är 33 år och egenföretagare och söker personer som uppskattar ett lugnt och ordningsamt hem. Berätta gärna lite om dig själv, vad du gör och hur länge du söker boende.",
-    "district": "Västra Frölunda",
-    "rooms": 1.0,
-    "area_m2": 10.0,
-    "rent": 4300,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-19T17:31:20+00:00", "clock": "17:31:20"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-19T20:28:57+00:00", "clock": "20:28:57"};
