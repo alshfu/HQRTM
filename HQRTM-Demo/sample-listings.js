@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Västanvindsgatan, Göteborg",
+    "url": "https://qasa.com/p/1531441",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7ZJ1WA4DFKYA3BJ3BW5XFG.jpg",
+    "description": "Jag hyr ut min fina och trivsamma lägenhet vid Wieselgrensplatsen på centrala Hisingen eftersom jag flyttar till Tyskland för arbete.\n\nLägenheten är ljus och hemtrevlig med stora fönster, vackert parkettgolv och balkong mot en lugn och grön innergård. Den har ett rymligt vardagsrum, separat sovrum, kök med matplats samt goda förvaringsmöjligheter, bland annat en praktisk klädkammare.\n\nKöket är fullt utrustat och har även bänkdiskmaskin. Lägenheten hyrs ut möblerad. Exakt vad som ska finnas kvar kan vi komma överens om tillsammans, exempelvis köksutrustning, porslin, sängkläder och handdukar.\n\nHär bor du lugnt och grönt, samtidigt som du snabbt och enkelt tar dig till centrala Göteborg. På Wieselgrensplatsen finns mataffärer, butiker, restauranger, service och goda kollektivtrafikförbindelser. Lägenheten ligger även nära Ramberget, Flunsåsparken och Hisingsparken, med fina möjligheter till promenader, löpning och andra utomhusaktiviteter.\n\nHyra och kostnader\nMånadshyran är 9 264 kr och inkluderar värme, möblering och bredband. Beloppet är beräknat utifrån 2026 års förstahandshyra och kommer att justeras i motsvarande grad när 2027 års ordinarie hyra har fastställts.  \n\nEl och elnät ingår inte i hyran utan tecknas och betalas av hyresgästen från tillträdesdagen.\n\nLägenheten är tillgänglig från mitten av februari 2027 och hyrs inledningsvis ut under ett år, med möjlighet till förlängning efter överenskommelse och godkännande från hyresvärden. Uppsägningstiden är tre kalendermånader för båda parter.\n\nUthyrningen sker under förutsättning att den godkänns av hyresvärden.\n\nJag söker en skötsam och ansvarsfull hyresgäst som tar väl hand om lägenheten. Skriv gärna några rader om dig själv, vad du arbetar eller studerar med, vem eller vilka som ska bo i lägenheten samt önskat inflyttningsdatum.",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 46.0,
+    "rent": 8744,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Fjärde Långgatan, Göteborg",
     "url": "https://qasa.com/p/1265643",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/2b734c4f73f1df05719e9fe20b1fb898d0899737251b8c3f55bd7ccbbfa27554.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Steglitsegatan , Göteborg",
-    "url": "https://qasa.com/p/1531317",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7AFPCMES4ZGXN889SXPQK0.jpg",
-    "description": "Nu finns möjlighet att hyra en trevlig lägenhet om 1 rum och kök i villa med öppen planlösning . 30 kv. m. \nBostaden ligger i ett lugnt och omtyckt villaområde med nära till  grönområden.\nEgen ingång\nMöblerad\nTillsvidare\nBottenvåning\nDeposition:   1 månadshyra\nHyra  6000+500 Värme, vatten, el\nbredband/TV ingår inte\nLedig från 15 januari\n\nJag söker en skötsam, rök- och djurfri hyresgäst med ordnad ekonomi (fast inkomst eller studiemedel). Skriv gärna några rader om dig själv, vad du sysslar med och hur länge du önskar hyra så hör jag av mig för visning!",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 30.0,
-    "rent": 6000,
-    "floor": 0,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-19T20:28:57+00:00", "clock": "20:28:57"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-19T23:23:18+00:00", "clock": "23:23:18"};
