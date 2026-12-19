@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Vindragaregatan, Göteborg",
+    "url": "https://qasa.com/p/1531286",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA72YA25A9EGG1THV74WY09W.jpg",
+    "description": "Ljus och luftig genomgånglägenhet på 2:a våningen med separat kök och hall samt nybyggd balkong i västerläge. Köket är fullt utrustat samt har diskmaskin. Rummet och hallen har nya ljusa golv samt nymålade vita väggar. Sängen är 140cm bred så den passar två personer och är mysigt inbyggd för lite mer avskildhet. Nytt, helkaklat badrum med dusch. \n\n3 minuters promenad till närmsta busshållplats och 7 minuters promenad till knutpunkten Hjalmar Brantingsplatsen. Härifrån tar man sig enkelt till centralstationen med kollektivtrafik på bara 5 minuter. Promenadavstånd till köpcentra, stor matbutik, vårdcentral samt till grönområde och utsiktsplats.\n\nI hyran ingår värme, vatten och internet.\n\nBright and airy dual aspect flat on 1st floor with separate kitchen and hallway and a newbuilt balcony facing west. The kitchen is fully equipped plus has a dishwasher. The room and the hallway have new bright floors and newpainted white walls. The bed is 140cm so can fit two persons and is built in for more privacy. New, tiled bathroom with shower. \n\n3 minutes walk to the nearest bus stop and 7 minutes walk to the junction Hjalmar Brantingsplatsen from where you easily get to the Central staion with public transport in only 5 minutes. Walking distance to shopping malls, large grocery store and medical clinics as well as to green areas and a look out point.\n\nThe rent includes heating, water and internet. ",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 33.0,
+    "rent": 11000,
+    "floor": 2,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Stengetsgatan, Västra Frölunda",
     "url": "https://qasa.com/p/1531055",
     "image_url": null,
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Odinslundsgatan, Göteborg",
-    "url": "https://qasa.com/p/1462372",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/e09b0998b168e7eabbafdba42794a2b3fb150251116c66ff88f452150c466541.jpg",
-    "description": "English\nRoom for Rent in Central Gothenburg , Shared Male Accommodation\n\nWe are renting out a furnished room in a spacious 135 sqm apartment, shared with calm and responsible male tenants. We are looking for a quiet, non-smoking, and pet-free individual who values a peaceful and well-functioning home.\n\nAbout the Apartment:\n\nPrivate, lockable room furnished with a bed, desk, chair, mirror, bookshelf, and wardrobe. Shared kitchen, dining room, bathroom with shower, and an additional toilet. Fully equipped kitchen with utensils, washing machine, and dryer. Rent includes electricity, water, and internet.\nReady to move in.\n\nLocation:\n\nCentrally located with views over Gothenburg.\n5 minutes by train to the Central Station.\n10-minute walk to Liseberg, Korsvägen, and Scandinavium.\nClose to public transport – bus, tram, and train.\nBicycle racks available.\n\nPlease Note:\n\nNo smoking or pets allowed.\nFor everyone’s comfort, visits from friends or relatives are not permitted.\n\nAre you a responsible person looking for safe and well-organized housing? \n\nSend us a brief introduction about yourself, and we will get back to you as soon as possible.\n\n\nSvenska\nRum uthyres i centrala Göteborg, delat boende för män\n\nVi hyr nu ut ett möblerat rum i en välplanerad lägenhet på cirka 135 kvm. Boendet delas med andra lugna och ordningsamma män. Vi söker dig som är ansvarsfull, djur- och rökfri samt uppskattar ett stillsamt och välfungerande hem.\n\nOm bostaden:\n\nRummet är privat med egen nyckel, möblerat med säng, skrivbord, stol, spegel, bokhylla och garderob. Du delar kök, matsal, badrum med dusch samt en extra toalett. Fullt utrustat kök med husgeråd samt tvätt- och torkmaskin. Hyran inkluderar el, vatten och internet.\nFärdig för att flytta in.\n\nLäge:\n\nCentralt belägen med utsikt över Göteborg.\n5 minuter med tåg till Centralstationen.\n10 minuters promenad till Liseberg, Korsvägen och Scandinavium.\nNära till kollektivtrafik – buss, spårvagn och tåg.\nCykelställ finns att tillgå.\n\nObservera:\n\nRökning och husdjur är inte tillåtna.\nFör allas trivsel är besök från vänner och anhöriga inte tillåtet.\n\nÄr du en ansvarstagande person som söker ett tryggt och trivsamt boende?\nSkriv gärna några rader om dig själv, så hör vi av oss snarast.\n\n\n\n\n",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 23.0,
-    "rent": 6700,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-19T06:56:18+00:00", "clock": "06:56:18"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-19T12:59:24+00:00", "clock": "12:59:24"};
