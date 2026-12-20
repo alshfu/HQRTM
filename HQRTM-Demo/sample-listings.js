@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Mölndalsvägen, Göteborg",
+    "url": "https://qasa.com/p/1305893",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01e3b900b426e10d94cfc76e74af8e7977b59efee421e5fb8118e616ddb2e0ea.png",
+    "description": "Mysig och modern 1,5:a på Mölndalsvägen 63 – 39 kvm\n\nNu finns möjlighet att hyra en fin och möblerad lägenhet på attraktiva Mölndalsvägen 63 i Almedal, Göteborg.\n\n* 39 kvm, 1,5 rum\n* Fullt möblerad\n* Modernt kök och badrum\n* Bra kommunikationer\n* Nära mataffärer, gym och service\nMöjlighet att hyra parkering inomhus 1200:-",
+    "district": "Göteborg",
+    "rooms": 1.5,
+    "area_m2": 39.0,
+    "rent": 11500,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Oxhagsgatan, Göteborg",
+    "url": "https://qasa.com/p/1531799",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAAE08WSCGDNTW59K7JYBD2C.jpg",
+    "description": "1 rum och kök i ett flerfamiljshus i Kungsladugård.",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 25.0,
+    "rent": 6600,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Rubingatan, Västra Frölunda",
     "url": "https://qasa.com/p/1531767",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAAACZDMVPACR2XDATVH8X1P.jpg",
@@ -25,7 +55,7 @@ window.HQRTM_SAMPLE = [
     "district": "Göteborg",
     "rooms": 1.5,
     "area_m2": 37.0,
-    "rent": 14500,
+    "rent": 14000,
     "floor": null,
     "has_balcony": null,
     "has_kitchen": true,
@@ -51,7 +81,7 @@ window.HQRTM_SAMPLE = [
     "title": "Önskevädersgatan, Göteborg",
     "url": "https://qasa.com/p/1530667",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA47ESEN2T9P51JXW1N79A61.jpg",
-    "description": "Notera att vi är privatpersoner som äger vår lägenhet, inte ett bostadsföretag som kan erbjuda förstahandskontrakt och obestämd uthyrnings period. Vår bostadsrättsförening tillåter uthyrning i max ett år. \n\nVår 3:a som vi bott 18 år i ligger på Hisingen i ett mycket fint och lugnt område med en välskött innergård med fräsch lekplats för de mindre och grillmöjligheter för de äldre. På somrarna träffas många familjer och grillar tillsammans medan barnen leker på ett flertal trevliga aktiviteter på innergården.\n\nVi har även promenadavstånd till naturen inkluderat en liten sjö med ännu en fin lekplats mm.  3 spårvagnslinjer och bara 4 minuters promenad utanför hemmet till dem och ca 15 min in till Nordstan/city.\n\nPå innergården ligger också vår trappuppgång som har regelbunden städning och 2 trappor upp bor vi i ett 3 våningshus.\nVid ert besök för att titta på lägenheten ringer ni  på Grindal/Lenk på porttelefonen och vi öppnar för er.\n\nVi har flyttat till sommarhuset, därför hyr vi ut vår lägenhet.\n\nMöjlighet finns att längre fram att köpa lägenheten om ni känner att det alternativ skulle vara bra för er.\n\nDET SOM INGÅR I HYRAN \nhyra, el, värme, tv's basutbud från tele2. \nDE MÖBLER SOM FINNS ÄR\nSoffa fåtölj, köksbord och stolar, hatthylla, skoställ, och all takbelysning.\nDE VITVAROR SOM FINNS ÄR\nKYL & Frys, Diskmaskin Mikrovågsugn, Spis & spisfläkt.\n\nPå entréplan fins en stor tvättstuga med 2 stora tvättmaskiner & torktumlare och även ett stort torkrum.\n\nFÖR ATT BLI 2a HANDS HYRESGÄST \n1) Kom och titta på lägenheten.\n\n2) Vår bostadsrättsförening, HSB, kontaktar dig/er för godkännande av er som 2:a hands hyresgäst. De tillåter 2:a hands uthyrning 1 år i taget med eventuell förlängning.\nFörstahandskontrakt är det inte tal om, eftersom det är jag och min fru som äger lägenheten.\n\n3) vi skriver ett hyreskontrakt oss emellan på Qasas   Hyreskontrakts mall.",
+    "description": "VIKTIG INFORMATION\nDen nuvarande hyresgästen flyttar ut 28:e februari 2027, därför måste vi synkronisera en visning med dem medan de fortfarande bor där.\n\nOch på grund av att vi själva bor på annan ort, 2,5 timmar ifrån lägenheten, \nkommer vi att enas med dem och bestämma en speciell visningsdag olika tider.\nVi meddelar vilken det blir.\n\nNOTERA OCKSÅ att vi är privatpersoner som äger vår lägenhet, inte ett bostadsföretag som kan erbjuda förstahandskontrakt och obestämd uthyrnings period. Vår bostadsrättsförening tillåter uthyrning i max ett år. \n\nOM LÄGENHETEN \nVår 3:a som vi bott 18 år i ligger på Hisingen i ett mycket fint och lugnt område med en välskött innergård med fräsch lekplats för de mindre och grillmöjligheter för de äldre. På somrarna träffas många familjer och grillar tillsammans medan barnen leker på ett flertal trevliga aktiviteter på innergården.\n\nVi har även promenadavstånd till naturen inkluderat en liten sjö med ännu en fin lekplats mm.  3 spårvagnslinjer och bara 4 minuters promenad utanför hemmet till dem och ca 15 min in till Nordstan/city.\n\nPå innergården ligger också vår trappuppgång som har regelbunden städning och 2 trappor upp bor vi i ett 3 våningshus.\nVid ert besök för att titta på lägenheten ringer ni  på Grindal/Lenk på porttelefonen och vi öppnar för er.\n\nVi har flyttat till sommarhuset, därför hyr vi ut vår lägenhet.\n\nMöjlighet finns att längre fram att köpa lägenheten om ni känner att det alternativ skulle vara bra för er.\n\nDET SOM INGÅR I HYRAN \nhyra, el, värme, tv's basutbud från tele2. \nDE MÖBLER SOM FINNS ÄR\nSoffa fåtölj, köksbord och stolar, hatthylla, skoställ, och all takbelysning.\nDE VITVAROR SOM FINNS ÄR\nKYL & Frys, Diskmaskin Mikrovågsugn, Spis & spisfläkt.\n\nPå entréplan fins en stor tvättstuga med 2 stora tvättmaskiner & torktumlare och även ett stort torkrum.\n\nFÖR ATT BLI 2a HANDS HYRESGÄST \n1) Kom och titta på lägenheten.\n\n2) Vår bostadsrättsförening, HSB, kontaktar dig/er för godkännande av er som 2:a hands hyresgäst. De tillåter 2:a hands uthyrning 1 år i taget med eventuell förlängning.\nFörstahandskontrakt är det inte tal om, eftersom det är jag och min fru som äger lägenheten.\n\n3) vi skriver ett hyreskontrakt oss emellan på Qasas   Hyreskontrakts mall.",
     "district": "Göteborg",
     "rooms": 3.0,
     "area_m2": 69.0,
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": null,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Bygdeborgsvägen , Göteborg",
-    "url": "https://qasa.com/p/1531377",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7G81K15BEDVM2HE8C9BRN7.jpg",
-    "description": "I källaren av vår villa har vi en renoverad lägenhet med 4 möblerade rum som vi hyr ut till studenter. Lägenheten ligger i ett lugnt villaområde nära busshållplatsen Bjurslättsliden. Goda förbindelser till city/universitetet och nära natur samt löparspår i Hisingsparken.\n\nLägenheten har en separat ingång och ni som hyr delar kök, matplats, allrum och badrum. Det finns diskmaskin och tvättmaskin. Vatten, el, värme och internet ingår i hyran.\n\nVi har ett rum ledigt på 12kvm med hyra på 5300kr / månad.\n\nVi hyr inte ut hela lägenheten och det är inte okej att dela på ett rum. Förskottsbetalning och 2 månaders uppsägning. Vi vill att den som hyr är rökfri och husdjur undanbedes. Det finns dessvärre inte möjlighet att parkera bil på gatan eller uppfarten vid huset. \n\nSkicka oss en kort presentation om du är intresserad så hör vi av oss om det blir aktuellt. \n\nMed vänlig hälsning \n\nAndreas och Therese",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 12.0,
-    "rent": 5300,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Flöjtgatan, Västra Frölunda",
-    "url": "https://qasa.com/p/1531489",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA95DW9K1A4JRSKRB5M2VX2K.jpg",
-    "description": "Möblerad 2:a i Västra Frölunda\nEn trevlig tvåa med balkong i västläge. \nLägenheten är attraktivt belägen, nära Frölunda Torg och Ruddalens natur området, mycket bra kommunikationer (22 min till centralstationen och 10 min till Sahlgrenska)\nMöblerad \nHyreslängd: Omgående inflytt fram 2027.02.01 (ev tidigare om så önskas) och minst i 12 månader.\nIngår: Värme vatten, bredband, föreningens utbud av tv-kanaler inkluderat i hyran. \nÖvrigt: Gemensam tvättstuga i huset\nHyresgäst/er:\n. Icke rökare och djurfria\n. Fast anställning och god ekonomi\n. Inga betalningsanmärkningar\n. Kontakt sker med fullständiga personuppgifter, anställningsform, inkomst och arbetsgivare. Referenstagning sker innan kontraktsskrivning.\n\nMaila gärna vid intresse!\n\nMVH \n/Daniel",
-    "district": "Västra Frölunda",
-    "rooms": 2.0,
-    "area_m2": 55.0,
-    "rent": 11000,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-20T18:39:41+00:00", "clock": "18:39:41"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-20T21:56:22+00:00", "clock": "21:56:22"};
