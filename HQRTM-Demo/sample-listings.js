@@ -3,6 +3,51 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Önskevädersgatan, Göteborg",
+    "url": "https://qasa.com/p/1530667",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA47ESEN2T9P51JXW1N79A61.jpg",
+    "description": "Notera att vi är privatpersoner som äger vår lägenhet, inte ett bostadsföretag som kan erbjuda förstahandskontrakt och obestämd uthyrnings period. Vår bostadsrättsförening tillåter uthyrning i max ett år. \n\nVår 3:a som vi bott 18 år i ligger på Hisingen i ett mycket fint och lugnt område med en välskött innergård med fräsch lekplats för de mindre och grillmöjligheter för de äldre. På somrarna träffas många familjer och grillar tillsammans medan barnen leker på ett flertal trevliga aktiviteter på innergården.\n\nVi har även promenadavstånd till naturen inkluderat en liten sjö med ännu en fin lekplats mm.  3 spårvagnslinjer och bara 4 minuters promenad utanför hemmet till dem och ca 15 min in till Nordstan/city.\n\nPå innergården ligger också vår trappuppgång som har regelbunden städning och 2 trappor upp bor vi i ett 3 våningshus.\nVid ert besök för att titta på lägenheten ringer ni  på Grindal/Lenk på porttelefonen och vi öppnar för er.\n\nVi har flyttat till sommarhuset, därför hyr vi ut vår lägenhet.\n\nMöjlighet finns att längre fram att köpa lägenheten om ni känner att det alternativ skulle vara bra för er.\n\nDET SOM INGÅR I HYRAN \nhyra, el, värme, tv's basutbud från tele2. \nDE MÖBLER SOM FINNS ÄR\nSoffa fåtölj, köksbord och stolar, hatthylla, skoställ, och all takbelysning.\nDE VITVAROR SOM FINNS ÄR\nKYL & Frys, Diskmaskin Mikrovågsugn, Spis & spisfläkt.\n\nPå entréplan fins en stor tvättstuga med 2 stora tvättmaskiner & torktumlare och även ett stort torkrum.\n\nFÖR ATT BLI 2a HANDS HYRESGÄST \n1) Kom och titta på lägenheten.\n\n2) Vår bostadsrättsförening, HSB, kontaktar dig/er för godkännande av er som 2:a hands hyresgäst. De tillåter 2:a hands uthyrning 1 år i taget med eventuell förlängning.\nFörstahandskontrakt är det inte tal om, eftersom det är jag och min fru som äger lägenheten.\n\n3) vi skriver ett hyreskontrakt oss emellan på Qasas   Hyreskontrakts mall.",
+    "district": "Göteborg",
+    "rooms": 3.0,
+    "area_m2": 69.0,
+    "rent": 11780,
+    "floor": 2,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Nordgårdsgatan, Göteborg",
+    "url": "https://qasa.com/p/1531564",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA9JRMBGH5707CTRHN2DMGVE.jpg",
+    "description": "Hyr ut min fina gaveletta möblerad med fönster i två väderstreck och balkong med kvällssol. Lägenheten ligger i Krokslätt med närhet till både centrala Göteborg och Mölndal och hyrs ut under från början på februari. \n\nBostaden är 35 kvm med separat sovalkov där sängen är avskild från de sociala delarna av hemmet. Från sovalkoven som har en 160 cm bred säng nås den rymliga balkongen i västerläge. I anslutning till hallen finns en stor skjutdörrsgarderob med goda förvaringsmöjligheter. Badrummet är helkaklat och utrustat med en kombimaskin (kombinerat tvättmaskin och torktumlare). Det praktiska vinkelköket från Marbodal har en diskmaskin. Vardagsrummet är ljust och luftigt med fönster i två väderstreck. Här finns bland annat matbord, soffa och en 55’ Samsung the Frame TV. \n\nPrecis utanför ligger hållplatsen Elisedal där du tar dig till korsvägen på ca 4 min och till Mölndals innerstad på ca 8 min. 70 m bort finns Willys Elisedal och 500 m bort finner du ICA Maxi. I området finns även Nordic Wellness, caféer, restauranger och andra butiker. För den som söker grönområden och motionsspår ligger Safjället drygt en kilometer bort. \n\nI hyran ingår värme, vatten, internet och Tv (el och uppvärmning av vatten tillkommer på ca 300 kr/mån). Söker någon som vill hyra lägenheten under hela perioden. Rökning och husdjur är ej tillåtet\n\n",
+    "district": "Göteborg",
+    "rooms": 1.5,
+    "area_m2": 35.0,
+    "rent": 12000,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Bygdeborgsvägen , Göteborg",
+    "url": "https://qasa.com/p/1531377",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7G81K15BEDVM2HE8C9BRN7.jpg",
+    "description": "I källaren av vår villa har vi en renoverad lägenhet med 4 möblerade rum som vi hyr ut till studenter. Lägenheten ligger i ett lugnt villaområde nära busshållplatsen Bjurslättsliden. Goda förbindelser till city/universitetet och nära natur samt löparspår i Hisingsparken.\n\nLägenheten har en separat ingång och ni som hyr delar kök, matplats, allrum och badrum. Det finns diskmaskin och tvättmaskin. Vatten, el, värme och internet ingår i hyran.\n\nVi har ett rum ledigt på 12kvm med hyra på 5300kr / månad.\n\nVi hyr inte ut hela lägenheten och det är inte okej att dela på ett rum. Förskottsbetalning och 2 månaders uppsägning. Vi vill att den som hyr är rökfri och husdjur undanbedes. Det finns dessvärre inte möjlighet att parkera bil på gatan eller uppfarten vid huset. \n\nSkicka oss en kort presentation om du är intresserad så hör vi av oss om det blir aktuellt. \n\nMed vänlig hälsning \n\nAndreas och Therese",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 12.0,
+    "rent": 5300,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Flöjtgatan, Västra Frölunda",
     "url": "https://qasa.com/p/1531489",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA95DW9K1A4JRSKRB5M2VX2K.jpg",
@@ -60,51 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": null,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Leråkersgatan, Göteborg",
-    "url": "https://qasa.com/p/1491621",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7G5317E1Z5XH4CNHYRTZVM.jpg",
-    "description": "Fräsch och nybyggd 1:a med sovalkov (35 kvm) på 4:e våningen i Alpha Backaplan-byggnaden, precis ovanför Coop Saluhallen och strax utanför hållplatsen Tingstadsvass. Väldigt välplanerad med gott om förvaring, nordvästlig riktning med utsikt över Backaplan, hiss och rökfritt hus. Smidiga förbindelser in till centrala Göteborg (ca 8 min till Brunnsparken och 1 min till Hjalmar Brantingsplatsen med bl.a. buss 18). Inflyttning så fort som hyresvärden Skandia godkänner.\n\nÅker till Mexiko i 1-2 år från januari 2027, så jag söker någon som vill bo bra och ta hand om hemmet under tiden.\n\nMöbler som ingår: 160 cm säng med förvaring, soffa, stolar, bokhylla och byrå.\n\nBra att veta: Matbord ingår inte.\n\nHyra & villkor:\n\nGrundhyra: 8 670 kr/mån + 15 % möbleringstillägg = 9 971 kr/mån (värme, kallvatten och varmvatten ingår).\n\nEl: Debiteras som schablon / ytterligare månadsavgift (ca 460–500 kr/mån baserat på vinterfakturor, ofta lägre övriga månader) med avstämning mot faktisk förbrukning.\n\nBredband: Ingår inte (jag har inte haft fast bredband i lägenheten); ordnas vid behov av hyresgästen.\n\nSkandia Fastigheter är en trygg och bra hyresvärd. Andrahandsuthyrning sker efter godkännande av Skandia Fastigheter och Qasa (planerad start januari 2027, ca 1-2år).",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 35.0,
-    "rent": 9971,
-    "floor": 4,
-    "has_balcony": null,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Bergstigen, Askim",
-    "url": "https://qasa.com/p/1531342",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7CT612WTB8MXT2JNHNM0Z8.jpg",
-    "description": "En del av en villa som ligger i Askim området med fin utsikt. Helt nytt renoverat , 3 sovrum, 2 badrum, kök och ett vardagsrum med härlig utsikt . ",
-    "district": "Askim",
-    "rooms": 4.0,
-    "area_m2": 110.0,
-    "rent": 20000,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Blåsippsgatan, Göteborg",
-    "url": "https://qasa.com/p/1382768",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8R7X4ZDCYWX8Z82FKANAHWT.jpg",
-    "description": "Stort dubbelrum rum centralt i Göteborg.  10 minuter från centralstationen.  Wi-fi 1000 Mbit fiber stabil anslutning.  En underbar delad lägenhet med stort vardagsrum och kök med matplats samt stor terrass. Lägenheten är belägen i ett lugnt och bra område med bra kommunikationer och närhet till Liseberg, centrum, backaplan, Lindholmen och älvstranden samt Volvo. Gratis parkering. Lidl samt restauranger på gångavstånd. Kabel-TV, Värme, Vatten, sopor, samt elabonnemang och parkering ingår i hyran. Luftig och ljus nyrenoverad lägenhet med öppen planlösning i ett lugnt och härligt villaområde med närhet till  allt. Lägenheten ligger mycket centralt och det  är gångavstånd till både Backaplan, centrum samt till härliga grönområden.  Nära till både buss och spårvagn. Strövområden runt knuten.  Perfekt studentrum.  \n\nThis double room is like your own studio appartment with big kitchen and living room and two bedrooms and Office.  Central location with good communications in a safe calm area. Big parks nearby. I am happy to show it to you👍 The rent includes TV, heating, water, garbage, and parking. Perfect student room close to Lindholmen.",
-    "district": "Göteborg",
-    "rooms": 1.5,
-    "area_m2": 15.0,
-    "rent": 6000,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-20T07:58:34+00:00", "clock": "07:58:34"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-20T14:19:36+00:00", "clock": "14:19:36"};
