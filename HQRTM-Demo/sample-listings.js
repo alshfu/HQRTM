@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Flöjtgatan, Västra Frölunda",
+    "url": "https://qasa.com/p/1531489",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA95DW9K1A4JRSKRB5M2VX2K.jpg",
+    "description": "Möblerad 2:a i Västra Frölunda\nEn trevlig tvåa med balkong i västläge. \nLägenheten är attraktivt belägen, nära Frölunda Torg och Ruddalens natur området, mycket bra kommunikationer (22 min till centralstationen och 10 min till Sahlgrenska)\nMöblerad \nHyreslängd: Omgående inflytt fram 2027.02.01 (ev tidigare om så önskas) och minst i 12 månader.\nIngår: Värme vatten, bredband, föreningens utbud av tv-kanaler inkluderat i hyran. \nÖvrigt: Gemensam tvättstuga i huset\nHyresgäst/er:\n. Icke rökare och djurfria\n. Fast anställning och god ekonomi\n. Inga betalningsanmärkningar\n. Kontakt sker med fullständiga personuppgifter, anställningsform, inkomst och arbetsgivare. Referenstagning sker innan kontraktsskrivning.\n\nMaila gärna vid intresse!\n\nMVH \n/Daniel",
+    "district": "Västra Frölunda",
+    "rooms": 2.0,
+    "area_m2": 55.0,
+    "rent": 11000,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Västanvindsgatan, Göteborg",
     "url": "https://qasa.com/p/1531441",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7ZJ1WA4DFKYA3BJ3BW5XFG.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Katjas Gata, Hisings Backa",
-    "url": "https://qasa.com/p/1531345",
-    "image_url": null,
-    "description": "10 kvadratmeter rum\nI hyran ingår användning av kök badrum vardagsrum samt sovrum.\nJag hyr ut då jag bor själv i lägenhet men har flera rum tillgängliga.\nNå mig på 07048041",
-    "district": "Hisings Backa",
-    "rooms": 1.0,
-    "area_m2": 10.0,
-    "rent": 5000,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-20T02:05:27+00:00", "clock": "02:05:27"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-20T07:58:34+00:00", "clock": "07:58:34"};
