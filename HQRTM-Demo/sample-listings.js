@@ -3,6 +3,51 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Rubingatan, Västra Frölunda",
+    "url": "https://qasa.com/p/1531767",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAAACZDMVPACR2XDATVH8X1P.jpg",
+    "description": "Rum med utsikt över grönområde i en lugn del av staden.\n\nJag har ett rum över i en ljus och fin trea på 79 kvadratmeter. Kök och badrum är moderna och rummet har vita väggar och parkettgolv.\n\nLägenheten ligger nära havet, skogen och affärer (Frölunda Torg). Det tar fyra minuter att gå till närmsta mataffär och spårvagnshållplats. Till Linnéplatsen tar det 14 minuter med spårvagn. I hyran ingår bredband och tillgång till gym och bastu.\n\nJag letar efter en skötsam person som är van vid att ha det rent och fint omkring sig. Själv är jag 38 år, lugn och har lång erfarenhet av att dela lägenhet med andra.\n\nVälkommen att höra av dig!",
+    "district": "Västra Frölunda",
+    "rooms": 1.0,
+    "area_m2": 13.0,
+    "rent": 4850,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Vegagatan, Göteborg",
+    "url": "https://qasa.com/p/1531694",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAA35RBCM8GH1EGZFJB2CEGA.jpg",
+    "description": "Nu hyr jag ut min fina och välplanerade 1,5:a om 37 kvm på Vegagatan 56 i hjärtat av Linné. Lägenheten hyrs ut fullt möblerad eftersom jag kommer att arbeta på annan ort under en period.\n\nTillgänglig: från januari 2028 (flexibelt tillträde)\n\nI hyran ingår möbler, el, värme, vatten, tv samt bredband.\n\nLägenheten ligger på andra våningen i ett hus med hiss och erbjuder ett separat sovrum, ett modernt och välutrustat kök samt ett ljust och trivsamt vardagsrum. Tvättstuga finns i källaren.\n\nFöreningen har en lugn och grönskande innergård – en perfekt plats för morgonkaffet eller en avkopplande sommarkväll.\n\nLäget är svårslaget. Vegagatan är en lugn gata mitt i Linné, med caféer, restauranger och mataffärer precis runt hörnet. På bara några minuters promenad når du både spårvagn och buss vilket gör det enkelt att ta sig runt i Göteborg.\n\nJag söker en skötsam, rök- och djurfri hyresgäst med stabil ekonomi. Vid intresse är du varmt välkommen att mejla och berätta lite om dig själv.\n\nMöbleringen har ändrats i lägenheten sedan fotografering, finns en 160 cm säng,  matbord med fyra stolar, 3-sitssoffa med soffbord samt tv-bänk med TV..",
+    "district": "Göteborg",
+    "rooms": 1.5,
+    "area_m2": 37.0,
+    "rent": 14500,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Kärrsmossegatan, Göteborg",
+    "url": "https://qasa.com/p/1531683",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAA2Y7J8WDKD2JNTK9QMF72S.png",
+    "description": "Möblerad tvårumslägenhet om 45 kvm i källarplanet på en villa uthyres från 1 januari.\n\nLägenheten är fördelad på tambur, hall, badrum, kök och vardagsrum/sovrum och är belägen på centrala Hisingen med fem minuters promenad till spårvagn och 10 minuter med spårvagn/buss till Göteborg City.\nLägenheten har egen ingång och är möblerad med bl a; tvättmaskin, tv, säng, matbord, stor soffa,  lampor, kök med spis, kyl & frys, ugn, micro. Badrum och toalett finns i lägenheten. \nEl, värme och bredband ingår. \n\nLägenheten uthyres till en person.\n",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 45.0,
+    "rent": 7200,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Önskevädersgatan, Göteborg",
     "url": "https://qasa.com/p/1530667",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA47ESEN2T9P51JXW1N79A61.jpg",
@@ -60,51 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": null,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Västanvindsgatan, Göteborg",
-    "url": "https://qasa.com/p/1531441",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7ZJ1WA4DFKYA3BJ3BW5XFG.jpg",
-    "description": "Jag hyr ut min fina och trivsamma lägenhet vid Wieselgrensplatsen på centrala Hisingen eftersom jag flyttar till Tyskland för arbete.\n\nLägenheten är ljus och hemtrevlig med stora fönster, vackert parkettgolv och balkong mot en lugn och grön innergård. Den har ett rymligt vardagsrum, separat sovrum, kök med matplats samt goda förvaringsmöjligheter, bland annat en praktisk klädkammare.\n\nKöket är fullt utrustat och har även bänkdiskmaskin. Lägenheten hyrs ut möblerad. Exakt vad som ska finnas kvar kan vi komma överens om tillsammans, exempelvis köksutrustning, porslin, sängkläder och handdukar.\n\nHär bor du lugnt och grönt, samtidigt som du snabbt och enkelt tar dig till centrala Göteborg. På Wieselgrensplatsen finns mataffärer, butiker, restauranger, service och goda kollektivtrafikförbindelser. Lägenheten ligger även nära Ramberget, Flunsåsparken och Hisingsparken, med fina möjligheter till promenader, löpning och andra utomhusaktiviteter.\n\nHyra och kostnader\nMånadshyran är 9 264 kr och inkluderar värme, möblering och bredband. Beloppet är beräknat utifrån 2026 års förstahandshyra och kommer att justeras i motsvarande grad när 2027 års ordinarie hyra har fastställts.  \n\nEl och elnät ingår inte i hyran utan tecknas och betalas av hyresgästen från tillträdesdagen.\n\nLägenheten är tillgänglig från mitten av februari 2027 och hyrs inledningsvis ut under ett år, med möjlighet till förlängning efter överenskommelse och godkännande från hyresvärden. Uppsägningstiden är tre kalendermånader för båda parter.\n\nUthyrningen sker under förutsättning att den godkänns av hyresvärden.\n\nJag söker en skötsam och ansvarsfull hyresgäst som tar väl hand om lägenheten. Skriv gärna några rader om dig själv, vad du arbetar eller studerar med, vem eller vilka som ska bo i lägenheten samt önskat inflyttningsdatum.",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 46.0,
-    "rent": 8744,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Fjärde Långgatan, Göteborg",
-    "url": "https://qasa.com/p/1265643",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/2b734c4f73f1df05719e9fe20b1fb898d0899737251b8c3f55bd7ccbbfa27554.jpg",
-    "description": "Vi hyr ut ett rum nära allt :-).\n\nRummet är på ca 12m2. (lägenheten är på 100m2) och ligger avskilt Inkl. Säng, skåp, skrivbord, stol, el, värme och internet. Delat kök eget badrum. Tillgång till tvättstuga\nHyra 4800 kr per månad betalas månadsvis i förskott. Uppsägningstid 1 månad\n\nMycket bra läge med gångavstånd till det mesta, Universitet, Chalmers, affärer ,vårdcentral, apotek, gym etc.\nBra kommunikationer med spårvagn 3, 9, 11 och buss.\n\nSvara med: \nNamn\nÅlder\nOm du är Man eller Kvinna\nJobbar eller studerar\nBifoga gärna  din FB, Insta eller Linkedinprofil\n\nHälsningar\nFelicia",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 12.0,
-    "rent": 4800,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Gustavsgatan, Göteborg",
-    "url": "https://qasa.com/p/1531405",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MA7Q3P26KCHEHHZ1JHPF252R.jpg",
-    "description": "Rymlig tvåa i lugnt område. Egen ingång med uteplats och parkering utanför dörren. Badrummet är utrustat med egen tvättmaskin, gemensam tvättstuga finns även i huset.\n\nDelvis möblerat med soffa, TV-bänk, TV samt matplats för fyra personer. Möblerna kan tas bort om så önskas.\n\nEl, vatten och värme ingår. Internet får hyresgästen själv ordna.\n\nNära buss och spårvagn som tar dig in till centrala Göteborg på 10-15min. Flera mataffärer och restauranger på gångavstånd. Även Systembolaget och gym.\n\nUthyres då jag ska provbo som sambo.",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 58.0,
-    "rent": 11000,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-20T14:19:36+00:00", "clock": "14:19:36"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-20T18:39:41+00:00", "clock": "18:39:41"};
