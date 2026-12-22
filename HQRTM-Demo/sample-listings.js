@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Fredriksdalsgatan, Göteborg",
+    "url": "https://qasa.com/p/1532629",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAEDGVC3090DCR2TGXE666XS.jpg",
+    "description": "Rum uthyres – Göteborg\n\nEtt ljust rum på 14 m² uthyres i en lugn och välbelägen lägenhet. Du kommer att dela lägenheten med mig, och kök samt badrum är gemensamma utrymmen.\n\nLägenheten ligger nära spårvagn, mataffär och gym, med smidig förbindelse till centrala Göteborg.\n\nHyra: 6500 kr/månad (inkluderar el och internet).\n\nUthyrningsperiod: 1 år.\n\nJag söker en lugn, skötsam och renlig hyresgäst.\n\nVid intresse är du välkommen att höra av dig och berätta lite om dig själv.",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 14.0,
+    "rent": 6500,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Gräddgatan, Göteborg",
+    "url": "https://qasa.com/p/1532565",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAE5F9WCWZK2G4Q2SV52MY54.jpg",
+    "description": "Ljus tvåa på våning 12 i Kallebäck.\n\nLägenheten har inglasad balkong i söderläge, sol från soluppgång till cirka 16.30 på eftermiddagen. Gott om förvaring i hallen med långt parti med skjutdörrar och därtill ett förråd som idag används som klädkammare.\nEl, vatten, bredband och tv (vanligt basutbud) ingår.\n\nMöblerad/omöblerad kan diskuteras.\n\nParkering i garage i samma byggnad med tillgång till laddning ingår. Laddning betalas separat.\n\nLägenheten ligger två minuters gång från Coop och med buss eller cykel är du på centralen på cirka 15 minuter.\n\nLägenheten ligger ute till försäljning men med tanke på marknaden är det svårsålt.",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 49.0,
+    "rent": 13000,
+    "floor": 12,
+    "has_balcony": true,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Måns Torbjörnsvägen, Göteborg",
     "url": "https://qasa.com/p/1532416",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MACXCFJEDFFFP4FJC6CFD767.jpg",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Trädesgatan, Göteborg",
-    "url": "https://qasa.com/p/1532200",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MACAV5XMNTWHSGF2MZJPG8WP.jpg",
-    "description": "Modern vindslägenhet i ett mysigt område i centrala Backa-Hisingen med inflytt som kan ske omgående.\nBostaden erbjuder en öppen planlösning med ett härligt ljusinsläpp. Köket är stilrent och bjuder på goda arbetsytor, skåpförvaring samt maskinpark bestående av kyl/frys, ugn, spis, mikro och diskmaskin. Allrummet ger plats för både soffgrupp, sovdel samt matbord och stolar. Runtom i bostaden finns dimmbara spotlights. Badrummet är smakfullt byggt med sann hotellkänsla! Hyresgästen har tillgång till en tvättrum på bottenplan.\nOptimalt läge med ett stenkast till spårvagns- och busshållplats, mataffär, butiker, saluhall och centrum. Belägen nära kommunikation på Backaplan, Hjalmar Brantingplatsen och Lindholmen, tar ni er enkelt till centrala Göteborg. I Keillera park och Ramberget finns fin natur nära till hands. Ca 10 min till Volvo cars.\n",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 30.0,
-    "rent": 10200,
-    "floor": 0,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Säterigatan, Göteborg",
-    "url": "https://qasa.com/p/1532287",
-    "image_url": null,
-    "description": "Hyr ut en lägenhet 1 rummare på 37kvm i Eriksberg. 4 våningen med fin utsikt och balkong. Byggnaden blev färdigställd i våras och lägenheten är således i princip helt ny. Tvättmaskin och torktumlare finns samt diskmaskin. Bra förvaringsutrymmen med ett flertal garderober. Parkeringsplats finns i garaget som man når med hissen. Nära till vattnet samt till Eriksbergs handelsplats. Busshållplats precis nedanför huset. Ser helst att sökande är en tjej alternativt ett par. Krav på rökfritt i hela huset. Stadig inkomst ska kunna uppvisas och är ett krav. Observera att hyresvärden måste godkänna dig som söker bostaden. Uthyres i 1 år från och med 1 mars 2026.",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 37.0,
-    "rent": 9545,
-    "floor": 4,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-22T03:58:37+00:00", "clock": "03:58:37"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-22T11:18:45+00:00", "clock": "11:18:45"};
