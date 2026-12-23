@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Säve, Göteborg",
+    "url": "https://qasa.com/p/1488367",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8CJDCT4CFCT8SGQF566WMK4.jpg",
+    "description": "Detta är en intressekoll! \nFriliggande villa i vacker natur. \nMycket gediget och väl omhändertaget hus av pedanter.\n\nBilderna är begränsade då huset renoveras för tillfället. Mer bilder kommer. \n\nDet finns 3 gedigna sovrum och gott om plats. \n\nBilderna är endast sällskspsrum o matplats.\nSamt en bild på badrummet som stämmer i färg men vi håller på och fixar där också. ( nytt tvättställ etc) så stt ni förstår att allt inte ser exakt likadant ut som på bilderna. Men nästan!\n Vacker utsikt. Söderläge. Vacra omgivningar och bra promenad och löparrundor.\n\n  Stort öppet vardagsrum med flera indelade ytor. Just nu jobbas det med samtliga ytskikt (ni ser på bilden) och köket. Nya vitvaror..\n\nMycket bra och fina grundmaterial i hela huset. \nRiktiga parkettgolv. Kakel o klinker i badrum och på toa. \n\nStor inbjudande hall.\n\nStort rum ca 20 m2, med bäddsoffa och 110 cm säng.\nLiten sittyta för frukost. Extra ljudisolering. Riktigt parkettgolv. Närhet till liten toalett.\n\nStort trapphus i ek. \n\nMysigt kök (nya vitvaror) ( nya vitvaror)\nNymålade ytor. Ny diskbänk\n\nRetro badrum. (fräscht) kakel från uppsala ekeby.\nYtskikt fräscht. Tvättmaskin med torktumlare. Garderob och nytt handfat. Ny kommod. Ny toastol. Nytt badkar med duschyta. Ny avlastnings yta.\n\nTvå toaletter i fastigheten.\n\nMöjlighet till varmgarage. \n\nGårdsplan med parkeringsmöjlighet och stor trädgård med sittytor.\n\nNärhet till natur och fina promenadstråk och en stor gräsmatta. \n\nNära Göteborg och nära Torslanda och Kungälv.\nCa 15 minuter åt alla håll. Nära Volvo och Lindholmen.\n\nDetta är en intressekoll. \nRenovering pågår!\n\n\n\n\n\n",
+    "district": "Göteborg",
+    "rooms": 5.0,
+    "area_m2": 145.0,
+    "rent": 22000,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Östra Midvintersgatan, Göteborg",
     "url": "https://qasa.com/p/1532322",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MACMEZQXW0SY22A9Z6SRDRNH.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Herman Anderssons Väg 2, Göteborg",
-    "url": "https://qasa.com/p/1532855",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/f9ffff4b4a23396d8611742c4392a68e0303d4b224e856dfa3cf7fa02eafdfc1.jpg",
-    "description": "Nu kan vi erbjuda en 2 rum och kök på Herman Anderssons väg 2. Bostaden är disponerad på 40 kvm.\nHär bor du med ett fantastiskt läge med närhet till mataffär, grönområden och där du med enkelhet tar dig in till mer centrala delar.\n\nLägenheten kommer att visas av nuvarande hyresgäst.\n\nBostaden har individuell mätning och debitering av kostnaden för förbrukning för\nvarm- och kallvatten.\n\n(Hyran som visas i annonsen är för år 2026. Hyresförhandlingarna är inte klara ännu och därför kan vi inte presentera 2027 års hyra).\n\nLåter detta intressent, ansök redan idag.",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 40.0,
-    "rent": 8841,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-22T22:57:23+00:00", "clock": "22:57:23"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-23T03:12:42+00:00", "clock": "03:12:42"};
