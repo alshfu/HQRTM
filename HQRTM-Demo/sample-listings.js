@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Hult Åsens Väg, Askim",
+    "url": "https://qasa.com/p/1533188",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAH4E0KVYA7AD7RFJ03901HG.jpg",
+    "description": "Fin 2-rumslägenhet uthyres i Askim – nära Askimsbadet!\n\nEn ljus och trevlig lägenhet på 66 kvm uthyres från och med den 15 februari. Lägenheten ligger i ett attraktivt område i Askim, nära Askimsbadet, och består av ett sovrum, ett rymligt vardagsrum, kök, badrum med toalett samt en fin inglasad balkong där du kan njuta av en härlig och avkopplande miljö året runt.\n\nHyra: 11 600 kr/månad inklusive värme.\n\nUthyres i 6 månader med möjlighet till förlängning upp till 1 år.\n\nVid seriöst intresse, tveka inte att kontakta mig för mer information och visning!",
+    "district": "Askim",
+    "rooms": 2.0,
+    "area_m2": 66.0,
+    "rent": 11600,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Säve, Göteborg",
     "url": "https://qasa.com/p/1488367",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8CJDCT4CFCT8SGQF566WMK4.jpg",
@@ -85,26 +100,11 @@ window.HQRTM_SAMPLE = [
     "district": "Göteborg",
     "rooms": 3.0,
     "area_m2": 91.0,
-    "rent": 14385,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Kabbeleksgatan 4 B, Göteborg",
-    "url": "https://qasa.com/p/1532866",
-    "image_url": null,
-    "description": "1 mars 2027 kan vi erbjuda en 2 rum och kök på 59 kvm på Kabbeleksgatan.  \nFastigheten ligger i Kvillebäcken där du har nära till restauranger, spår- och busshållplatser, vårdcentral, skolor samt Backaplan. Inte alltför långt ifrån ligger även Hisingsparken med fina promenadstråk. \n\nLåter detta intressant, ansök redan idag.\nLycka till!",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 59.0,
-    "rent": 8616,
+    "rent": 14103,
     "floor": null,
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-23T03:12:42+00:00", "clock": "03:12:42"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-23T10:16:22+00:00", "clock": "10:16:22"};
