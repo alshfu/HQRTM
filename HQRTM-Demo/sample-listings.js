@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Toleredsgatan, Göteborg",
+    "url": "https://qasa.com/p/1504951",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M751T3QT7VFCWZBM6XWD6928.jpg",
+    "description": "-Möblerat med allt som behövs för att direkt flytta in\n-Inglasad balkong stort som ett extra rum som man kan avnjuta från tidig vår till sen höst\n- Inklusive internet och tv\n- Stort vardagsrum och sovrum \n- Köket har mycket förvaring \n- Stor kyl och stor frys \n- En stor walk in gardarob + flertal garderober både i sovrummet och hallen \n- Bastu som går att låna även en lokal ansluten till byggnader för exempelvis festligheter \n- 4 minuter till närmaste busshållplats \n- Lugnt och barnvänligt område\n- Direkt anslutning till slätta damm \n- Skola precis bredvid/ finns flertal förskolor i området\n- En trygg förening med god grannskap \n-  Elen faktureras i efterhand utifrån faktisk förbrukning. Eftersom vår förening har gemensam el (IMD) kan hyresgästen inte teckna ett eget elavtal- elkostnad kommer separat i hyresavin \n- Man måste bli godkänd av föreningen \n- Andrahandskontrakt skrivs mellan parterna\n- Man måste ha hemförsäkring under tiden man hyr bostaden ",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 56.0,
+    "rent": 12300,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Skalldalsvägen, Hovås",
     "url": "https://qasa.com/p/1533483",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAHY820N9DZG3J3TXKXKG5HE.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Säve, Göteborg",
-    "url": "https://qasa.com/p/1488367",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M8CJDCT4CFCT8SGQF566WMK4.jpg",
-    "description": "Detta är en intressekoll! \nFriliggande villa i vacker natur. \nMycket gediget och väl omhändertaget hus av pedanter.\n\nBilderna är begränsade då huset renoveras för tillfället. Mer bilder kommer. \n\nDet finns 3 gedigna sovrum och gott om plats. \n\nBilderna är endast sällskspsrum o matplats.\nSamt en bild på badrummet som stämmer i färg men vi håller på och fixar där också. ( nytt tvättställ etc) så stt ni förstår att allt inte ser exakt likadant ut som på bilderna. Men nästan!\n Vacker utsikt. Söderläge. Vacra omgivningar och bra promenad och löparrundor.\n\n  Stort öppet vardagsrum med flera indelade ytor. Just nu jobbas det med samtliga ytskikt (ni ser på bilden) och köket. Nya vitvaror..\n\nMycket bra och fina grundmaterial i hela huset. \nRiktiga parkettgolv. Kakel o klinker i badrum och på toa. \n\nStor inbjudande hall.\n\nStort rum ca 20 m2, med bäddsoffa och 110 cm säng.\nLiten sittyta för frukost. Extra ljudisolering. Riktigt parkettgolv. Närhet till liten toalett.\n\nStort trapphus i ek. \n\nMysigt kök (nya vitvaror) ( nya vitvaror)\nNymålade ytor. Ny diskbänk\n\nRetro badrum. (fräscht) kakel från uppsala ekeby.\nYtskikt fräscht. Tvättmaskin med torktumlare. Garderob och nytt handfat. Ny kommod. Ny toastol. Nytt badkar med duschyta. Ny avlastnings yta.\n\nTvå toaletter i fastigheten.\n\nMöjlighet till varmgarage. \n\nGårdsplan med parkeringsmöjlighet och stor trädgård med sittytor.\n\nNärhet till natur och fina promenadstråk och en stor gräsmatta. \n\nNära Göteborg och nära Torslanda och Kungälv.\nCa 15 minuter åt alla håll. Nära Volvo och Lindholmen.\n\nDetta är en intressekoll. \nRenovering pågår!\n\n\n\n\n\n",
-    "district": "Göteborg",
-    "rooms": 5.0,
-    "area_m2": 145.0,
-    "rent": 22000,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-23T17:26:13+00:00", "clock": "17:26:13"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-23T22:03:55+00:00", "clock": "22:03:55"};
