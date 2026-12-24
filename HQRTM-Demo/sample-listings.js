@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Virveltorget, Göteborg",
+    "url": "https://qasa.com/p/1533694",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAMTHZVH8ACJY5SS547W4KA2.jpg",
+    "description": "Ljus och modern 2:a i hjärtat av Kvillebäcken uthyres\n\nNu hyr jag ut min välplanerade tvåa om 61 kvm i attraktiva Kvillebäcken. Lägenheten är en nyproduktion och ligger på våning 4 med en härlig balkong i kvällssol.\n\nBostaden hyrs ut omöblerad och erbjuder en modern standard med fullt utrustat kök samt vitvaror såsom tvättmaskin och diskmaskin. Lägenheten har mycket goda förvaringsmöjligheter med flera garderober och skjutdörrar samt en genomtänkt planlösning som skapar en rymlig och trivsam känsla.\n\nFastigheten har en lugn och trevlig atmosfär med skötsamma grannar och en välskött förening där gemensamma utrymmen städas regelbundet.\n\nUthyrningen gäller initialt i 12 månader med möjlighet till förlängning.\n\nOmrådet\nLäget är mycket centralt med gångavstånd till spårvagn, som tar dig in till centrala Göteborg på cirka 6–7 minuter. I närområdet finns flera gym, bland annat Nordic Wellness och Fitness24Seven, samt matbutiker, restauranger och grönområden. Du har även nära till Ramberget med fina promenadstråk och utsiktsplatser.\n\nIngår i hyran:\n\n* El\n* Internet\n* Parkeringsplats i parkeringshus\n* Tvättmaskin\n* Diskmaskin\n\nVid intresse är du varmt välkommen att höra av dig med en kort presentation av dig själv.",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 61.0,
+    "rent": 15950,
+    "floor": 4,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Skolgatan, Göteborg",
     "url": "https://qasa.com/p/1532819",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAEXYQ3XGT5JFX9DR92V8MAW.jpg",
@@ -66,7 +81,7 @@ window.HQRTM_SAMPLE = [
     "title": "Bangårdsgatan, Göteborg",
     "url": "https://qasa.com/p/1527452",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M9R0WC6XKMTBBSRMVGX5T6VZ.jpg",
-    "description": "Centralt belägen etta med gott ljusinsläpp på våning 6 och nära anslutning till kollektivtrafik. Gym, cafe och matbutik finns i samma byggnad eller byggnad nästintill. Hyrs ut delvis möblerad (säng, köksredskap, städprodukter och viss vardagsrum möbler finns). Eget kök och badrum med dusch. Tvättstuga med torktumlare finns i samma byggnad.\n\nHör gärna av er vid intresse! Önskar se arbetsintyg/sysselsättning, dina tre senaste lönespecifikationer och 1-2 rimliga referenser :)",
+    "description": "Centralt belägen etta med gott ljusinsläpp på våning 6 och nära anslutning till kollektivtrafik. Gym, cafe och matbutik finns i samma byggnad eller byggnad nästintill. Hyrs ut delvis möblerad (säng, köksredskap, städprodukter och viss vardagsrum möbler finns). Eget kök och badrum med dusch. Tvättstuga med torktumlare finns i samma byggnad.\n\nTillgängligt för 1 gäst då endast ett set nycklar kommer ges ut\n\nHör gärna av er vid intresse! Önskar se arbetsintyg/sysselsättning, dina tre senaste lönespecifikationer och 1-2 rimliga referenser :)",
     "district": "Göteborg",
     "rooms": 1.0,
     "area_m2": 34.0,
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Skalldalsvägen, Hovås",
-    "url": "https://qasa.com/p/1533483",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAHY820N9DZG3J3TXKXKG5HE.jpg",
-    "description": "Hej!\nJag hyr ut en möblerad (kan också hyras omöblerad) studio i Hovås (södra Göteborg). Det är en studio på 13 kvadratmeter som är nyrenoverad. Lägenheten är ett förstahandskontrakt där jag hyr ut tillsvidare med två månaders uppsägning. Helst önskar jag dock ett uppehåll av kontraktet över sommaren, alltså från slutet av maj till början av augusti. Studion har en egen ingång. Det finns tvättmaskin, micro och golvvärme i badrummet. Det finns även en kyl och ett litet kök. Hyran ligger på 7000kr/mån och då ingår el, värme, vatten, sophämtning och bredband.  Det finns möjlighet till fri parkering och att ställa cykeln i garaget. Studion ligger i anslutning till naturreservatet Sandsjöbacka och även 2,5 km från havet. Det finns goda förbindelser till Göteborgs centrum, vilket tar cirka 20min med buss. \nHör av dig vid intresse. ",
-    "district": "Hovås",
-    "rooms": 1.0,
-    "area_m2": 13.0,
-    "rent": 7000,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-24T16:35:34+00:00", "clock": "16:35:34"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-24T21:29:47+00:00", "clock": "21:29:47"};
