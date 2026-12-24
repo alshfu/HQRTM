@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Fornminnesvägen, Göteborg",
+    "url": "https://qasa.com/p/1533559",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAK7QHP54S77PX8HR3DV1J9M.jpg",
+    "description": "Villa uthyres – Fornminnesvägen 3, Göteborg \n\nNu finns möjlighet att hyra en trevlig och ljus villa med öppen planlösning och bra sociala ytor.\n\nBostaden erbjuder ett rymligt kök med goda förvaringsmöjligheter, ett öppet vardagsrum, sovrum, balkong samt badrum med dusch och tvättmaskin.\n\nHuset är utrustat med  luftvärmepump för energieffektiv uppvärmning.\n\nHyresvillkor:\n- Inflyttning tidigast den 15 januari 2027.\n- Visning tidigast den 4 januari 2027.\n- Hyran betalas månadsvis i förskott.\n- El, uppvärmning, vatten och avlopp, internet, sophämtning samt övriga avtalade driftkostnader tillkommer och bekostas av hyresgästen.\n- Hyresgästen ska teckna egen hemförsäkring.\n\nAvtalsperiod och uppsägningstid:\n\nHyresavtalet är tidsbestämt och löper under 12 månader från överenskommet tillträdesdatum. Avtalet upphör vid hyresperiodens slut utan automatisk förlängning.\n\nOm hyresgästen önskar avsluta hyresavtalet innan den avtalade hyresperioden löpt ut gäller tre månaders uppsägningstid, med förbehåll för tvingande lagstiftning.\n\nUppsägning ska ske skriftligen. Hyresgästen ansvarar för betalning av hyra och avtalade driftkostnader under hela uppsägningstiden, även om avflyttning sker tidigare.\n\nEventuell förlängning av hyresperioden kräver en ny skriftlig överenskommelse mellan hyresvärden och hyresgästen.\n\nDeposition:\n\nEn deposition motsvarande en månadshyra betalas före tillträdet. Depositionen återbetalas efter avflyttning och genomförd slutbesiktning, med eventuella avdrag för obetalda hyror, avtalade driftkostnader, bristande flyttstädning eller skador utöver normalt slitage.\n\nOrdningsregler:\n\n- Rökning inomhus är inte tillåten.\n- Husdjur är inte tillåtna.\n- Hyresgästen ska vårda bostaden och tillhörande utemiljö väl.\n- Hyresgästen ansvarar för löpande trädgårdsskötsel, gräsklippning och snöskottning.\n- Hänsyn ska visas till grannar.\n- Bostaden får inte hyras ut i andra hand utan hyresvärdens godkännande.\n- Hyresgästen ansvarar för flyttstädning vid avflyttning.\n- Besiktning genomförs vid inflyttning och utflyttning.\n\nVi söker:\n\nEn skötsam, rökfri och ansvarsfull hyresgäst med stabil ekonomi, utan betalningsanmärkningar och som tar väl hand om huset.\n\nReferenser och underlag som styrker inkomst ska kunna uppvisa.\n\nVid intresse, skicka gärna en kort presentation med följande uppgifter:\n\n- Namn och ålder.\n- Sysselsättning och anställningsform.\n- Antal personer som ska bo i huset.\n- Önskat inflyttningsdatum.\n- Referenser från tidigare boende, om sådana finns.\n\nVisning sker enligt överenskommelse från den 4 januari 2027.\n\nVälkommen med din intresseanmälan!",
+    "district": "Göteborg",
+    "rooms": 4.0,
+    "area_m2": 96.0,
+    "rent": 15000,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Bangårdsgatan, Göteborg",
+    "url": "https://qasa.com/p/1527452",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M9R0WC6XKMTBBSRMVGX5T6VZ.jpg",
+    "description": "Centralt belägen etta med gott ljusinsläpp på våning 6 och nära anslutning till kollektivtrafik. Gym, cafe och matbutik finns i samma byggnad eller byggnad nästintill. Hyrs ut delvis möblerad (säng, köksredskap, städprodukter och viss vardagsrum möbler finns). Eget kök och badrum med dusch. Tvättstuga med torktumlare finns i samma byggnad.\n\nHör gärna av er vid intresse! Önskar se arbetsintyg/sysselsättning, dina tre senaste lönespecifikationer och 1-2 rimliga referenser :)",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 34.0,
+    "rent": 9100,
+    "floor": 6,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Toleredsgatan, Göteborg",
     "url": "https://qasa.com/p/1504951",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M751T3QT7VFCWZBM6XWD6928.jpg",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Drakenbergsgatan, Gteborg",
-    "url": "https://qasa.com/p/1533382",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAHJM90GD4KN3PZT3FH93ACX.jpg",
-    "description": "Det är 4 st. hyresgäster/studenter som delar på kök och badrum på en ovanvåning i en villa.  Det finns nu ett rum ledigt från den 1/2. Det tar 5 min. till spårvagnshållplatsen och det tar ca 20 min att promenera in till centrum. Rummen  passar några som skall studera i Gbg. Städning en gång i veckan ingår i priset.\nDet bor tre trevliga killar här redan. Så jag hoppas på att hitta en trevlig kille till.\nMed vänlig hälsning, Pia",
-    "district": "Gteborg",
-    "rooms": 1.0,
-    "area_m2": 12.0,
-    "rent": 6000,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Hult Åsens Väg, Askim",
-    "url": "https://qasa.com/p/1533188",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAH4E0KVYA7AD7RFJ03901HG.jpg",
-    "description": "Fin 2-rumslägenhet uthyres i Askim – nära Askimsbadet!\n\nEn ljus och trevlig lägenhet på 66 kvm uthyres från och med den 15 februari. Lägenheten ligger i ett attraktivt område i Askim, nära Askimsbadet, och består av ett sovrum, ett rymligt vardagsrum, kök, badrum med toalett samt en fin inglasad balkong där du kan njuta av en härlig och avkopplande miljö året runt.\n\nHyra: 11 600 kr/månad inklusive värme.\n\nUthyres i 6 månader med möjlighet till förlängning upp till 1 år.\n\nVid seriöst intresse, tveka inte att kontakta mig för mer information och visning!",
-    "district": "Askim",
-    "rooms": 2.0,
-    "area_m2": 66.0,
-    "rent": 11600,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-24T02:29:16+00:00", "clock": "02:29:16"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-24T09:14:04+00:00", "clock": "09:14:04"};
