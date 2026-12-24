@@ -3,6 +3,51 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Skolgatan, Göteborg",
+    "url": "https://qasa.com/p/1532819",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAEXYQ3XGT5JFX9DR92V8MAW.jpg",
+    "description": "Trevligt övernattningsrum med tanken om enkelt kompakt living i centrala Haga uthyres med fördel till veckopendlare, student eller liknande under perioden 4 januari– 30 april 2027 (med möjlighet till förlängning).  \n\nOm boendet:  \n• (1) st rum fullt möblerat med utdragbar säng, se bilder.\n• bredband & el ingår  \n• Täcke, kudde, sängkläder, handduk och köksgeråd ingår.\n• tillgång till kök för enklare matlagning.\n• Uthyrning: 1–5 nätter/vecka (mån–fre), finns viss flexibilitet för eventuellt delvis heltidsboende.\n• Hyra: 6 300 kr /månad\n\nSökes: (1 person) som:  \nhar anställning (fast eller projekt), studerar, gästforskar eller liknande som är lugn och ordningsam samt innehar en sund och aktiv livsstil. \n\nDu är positiv, öppensinnad, har i övrigt en trevlig och hygienisk personlighet  där du gillar att hålla det rent och fräscht omkring dig\n\nDu är även engagerad i saker som du gör, planerar din tid, gillar att göra saker metodiskt och ordentligt samt uppskattar att hålla överenskommen ordning i såväl eget rum som övriga gemensamma ytor? \n\nDå kommer du trivas alldeles utmärkt och passa perfekt som \"roomie\" här i fin och skön bostad på Skolgatan! \n\n\nHyra: 6 300 kr + 1 st månadshyra i deposition vid kontraktsskrivning, goda referenser efterfrågas. \n\nAnsökan:  \nskriv och berätta lite om dig själv (sysselsättning, boendebehov, intressen, ålder m.m.).   \n\nObs! \nEndast kompletta ansökningar med ifylld Blocket-profil och personligt svar behandlas.  Rummet uthyres endast till en (1 st) person ej par. \n\nLön i form av förvärvsinkomst eller CSN ses som lämplig/ godkända inkomster.\n\nÅterkoppling sker om du går vidare i processen. Om annonsen finns kvar är rummet fortfarande ledigt.   \n\nVälkommen med din intresseanmälan!  \n\nMed vänlig hälsning, \n// BoJ\n",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 13.0,
+    "rent": 6300,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Monsungatan, Göteborg",
+    "url": "https://qasa.com/p/1533612",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAKZEFZ6464M2AZMK8736VX1.jpg",
+    "description": "Mysig etta med stor inglasad balkong och havsutsikt\n\nNu hyr jag ut min trivsamma etta i ett lugnt och trevligt område! Lägenheten har en stor inglasad balkong (ca 10kvm) med fin havsutsikt, perfekt för att förlänga säsongen och njuta av morgonkaffet.\n\nLäget:\nDu bor med gångavstånd till restauranger, mataffärer och gym. Kommunikationerna är fantastiska med busshållplats precis utanför dörren och färjeläge bara 5 minuters promenad bort, vilket tar dig smidigt in till stan.\n\nHyresperiod:\nJag hyr ut lägenheten eftersom jag ska på utbytestermin. Exakta datum för in- och utflytt är flexibla och kan diskuteras, men inflyttning behöver ske senast den 31 januari 2027.\n\nOm dig:\nJag söker en ordningssam och ansvarsfull tjej som kommer ta väl hand om mitt hem. Referenser från tidigare hyresvärdar är ett plus!",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 29.0,
+    "rent": 10000,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Kobbeslätten, Askim",
+    "url": "https://qasa.com/p/1533588",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAKPB7ZN246FBBS1NJJH0X42.jpg",
+    "description": "Modern och välplanerad 2:a med uteplats i Sisjön\n\nVälkommen till en ljus och fin nyproducerad tvåa i ett attraktivt område med närhet till såväl natur som shopping och goda kommunikationer.\n\nOm bostaden\n- Lägenheten uthyres fullt möblerad och tillhörande förråd ingår.\n- Egen uteplats med härlig eftermiddagssol mot innergården.\n- Trevlig gemensam innergård med sittplatser och grillmöjligheter.\n- Möjlighet till garageplats vid intresse.\n\nOm området\n- Närhet till grönområden och fina promenadstråk.\n- Gångavstånd till Sisjöns handelsområde med livsmedelsbutiker, Systembolaget, gym, restauranger och ett stort butiksutbud.\n- Cykelavstånd till havet.\n- Goda kommunikationer med både expressbussar och ordinarie busslinjer till centrala Göteborg, Mölndal och Torslanda. Till Linné tar det cirka 20 minuter.\n\nÖvrig information\n- Planlösningen på bilden är spegelvänd.\n- Lägenheten hyrs ut tills vidare och ligger samtidigt ute till försäljning. Eventuella visningar sker i samråd med hyresgästen. Vid en försäljning gäller åtminstone normal uppsägningstid (3 mån), men sker givetvis i samråd med hyresgästen.\n\nVälkommen att höra av dig vid intresse eller frågor!",
+    "district": "Askim",
+    "rooms": 2.0,
+    "area_m2": 54.0,
+    "rent": 10000,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Fornminnesvägen, Göteborg",
     "url": "https://qasa.com/p/1533559",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAK7QHP54S77PX8HR3DV1J9M.jpg",
@@ -60,51 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Södra Vägen, Göteborg",
-    "url": "https://qasa.com/p/1533468",
-    "image_url": null,
-    "description": "Rymlig 4:a på Södra vägen - uthyres i ett år från 1 januari 2027\nJag hyr ut min fina och rymliga\nlagenhet med attraktivt och centralt läge på Södra vägen 10 i\nGöteborg.\nOm lagenheten:\n* 4 rum och kök, 92 kvm\n* Våning 4\n* Stora, rymliga sovrum\n* Badrum med badkar och WC\nsamt en separat WC\n* Inglasad balkong mot Södra\nvagen\n* Fantastiskt centralt lage med\nnärhet till restauranger, shopping och kollektivtrafik\nHyra och villkor:\n* Månadshyra: 14 000 kr\n* Tillträde: 1 januari 2027\n* Uthyrningsperiod: 1 år\n* En månadshyra i förskott\n* Uthyrningen förutsätter\ngodkännande från\nFamiljebostader\nJag söker en skötsam, ansvarsfull hyresgäst med fast inkomst som tar val hand om lagenheten.\nVid intresse, skicka gärna ett privat meddelande med en kort presentation av dig sjalv, din sysselsättning och vilka som kommer att bo i lägenheten.",
-    "district": "Göteborg",
-    "rooms": 4.0,
-    "area_m2": 92.0,
-    "rent": 14000,
-    "floor": 4,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Övre Husargatan, Göteborg",
-    "url": "https://qasa.com/p/1533359",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAHHN6P96C7RSGVS0NSEQR25.jpg",
-    "description": "Del i lägenhet. 3 rum och kök. Delas med mor och son samt två stora hundar. 74 kvadrat badrum och kök delas. Internet via fiber.",
-    "district": "Göteborg",
-    "rooms": 1.0,
-    "area_m2": 20.0,
-    "rent": 4000,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Batterigatan, Göteborg",
-    "url": "https://qasa.com/p/1533319",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAHG3BPCZHKC1NHNXNDNTG2C.jpg",
-    "description": "🏡 Fin och nyrenoverad 2 rok uthyres i Gamlestaden!\n\nNu finns möjlighet att hyra en fin och trivsam lägenhet om 2 rum och kök på 55 kvm, belägen i populära Gamlestaden med ett mycket bra läge och närhet till det mesta!\n\n📍 Läget\n\n* Endast 2 minuters promenad till SKF-hållplatsen.\n* Cirka 10 minuter med spårvagn in till Göteborgs centrum.\n* 2 minuters gångavstånd till Coop och gym.\n\n🏠 Om lägenheten\n\n* 2 rum och kök, 55 kvm.\n* Nyrenoverat kök och badrum.\n* Hyrs ut delvis möblerad, med möjlighet att anpassa möbleringen efter önskemål.\n* Parkeringsplats finns att hyra för 500 kr/månad.\n\n💰 Hyra\n13 500 kr/månad.\n\nI hyran ingår:\n\n* El\n* Vatten\n* Värme\n* Bredband\n\n📅 Inflyttning\nPreliminärt från och med 3 januari 2027, med viss flexibilitet kring inflyttningsdatum.\n\n👤 Vem söker vi?\nVi söker en skötsam och ansvarsfull person eller ett par med stabil och god ekonomi. Vi ser gärna att du/ni är rökfria och djurfria.\n\nLåter detta intressant? Skicka gärna ett meddelande och berätta lite om dig/er, så återkommer jag med mer information och möjlighet till visning!\n\nVälkommen med din intresseanmälan!",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 55.0,
-    "rent": 13500,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-24T09:14:04+00:00", "clock": "09:14:04"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-24T16:35:34+00:00", "clock": "16:35:34"};
