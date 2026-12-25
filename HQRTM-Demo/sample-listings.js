@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Steen Priwins Gata, Göteborg",
+    "url": "https://qasa.com/p/1533712",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAN50AKV45B4TWNG4BP3GR4S.jpg",
+    "description": "Modern, ljus 3:a med öppen planlösning för kök och vardagsrum, två rum som i dag används som sovrum samt ett förråd/garderob.\n\nTill lägenheter hör två stora balkonger. Balkongen mot innergården har förmiddagssol medan balkongen mot skogssidan har eftermiddagssol.\n\nLägenheten har bekvämligheter såsom hiss, tvättmaskin, torktumlare, handdukstork, diskmaskin, induktionshäll samt stor kyl och frys.\n\nVita väggar i alla rum, stenplattor i hall och badrum.\n\nTrevligt område i direkt anslutning til Delsjö-terrängen. Närhet till kommunikationer, livsmedelsbutik, post, paketbox och cafe.\n\nTill Göteborgs centrum kan du cykla på några minuter eller ta spårvagn nr 5. \n\nMöjlighet att hyra garageplats i huset.\nKostnad för varmvattenförbrukning tillkommer. \nLägenheten är djurfri. Huset är rökfritt. \n\nLägenheten hyrs ut möblerad under utlandsvistelse, mars-december 2027.  Ena sovrummet (ej på bild) har våningssäng. Denna kan monteras ner om ni önskar. \n\nVälkomna att boka visning!",
+    "district": "Göteborg",
+    "rooms": 3.0,
+    "area_m2": 79.0,
+    "rent": 14158,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Virveltorget, Göteborg",
     "url": "https://qasa.com/p/1533694",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAMTHZVH8ACJY5SS547W4KA2.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Toleredsgatan, Göteborg",
-    "url": "https://qasa.com/p/1504951",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M751T3QT7VFCWZBM6XWD6928.jpg",
-    "description": "-Möblerat med allt som behövs för att direkt flytta in\n-Inglasad balkong stort som ett extra rum som man kan avnjuta från tidig vår till sen höst\n- Inklusive internet och tv\n- Stort vardagsrum och sovrum \n- Köket har mycket förvaring \n- Stor kyl och stor frys \n- En stor walk in gardarob + flertal garderober både i sovrummet och hallen \n- Bastu som går att låna även en lokal ansluten till byggnader för exempelvis festligheter \n- 4 minuter till närmaste busshållplats \n- Lugnt och barnvänligt område\n- Direkt anslutning till slätta damm \n- Skola precis bredvid/ finns flertal förskolor i området\n- En trygg förening med god grannskap \n-  Elen faktureras i efterhand utifrån faktisk förbrukning. Eftersom vår förening har gemensam el (IMD) kan hyresgästen inte teckna ett eget elavtal- elkostnad kommer separat i hyresavin \n- Man måste bli godkänd av föreningen \n- Andrahandskontrakt skrivs mellan parterna\n- Man måste ha hemförsäkring under tiden man hyr bostaden ",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 56.0,
-    "rent": 12300,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-24T21:29:47+00:00", "clock": "21:29:47"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-25T01:41:39+00:00", "clock": "01:41:39"};
