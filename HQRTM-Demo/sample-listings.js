@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Molnvädersgatan, Göteborg",
+    "url": "https://qasa.com/p/1533933",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAQA1M3ADQ50AJHK8P43SV36.jpg",
+    "description": "Ljus och fin lägenhet med härlig utsikt mot Svartedalen och centrala Göteborg!\n\nVi hyr ut vår trevliga möblerade 2:a i Biskopsgården under 1 år (med möjlighet till förlängning), pga arbete på annan ort.\n\nLägenhetsinformation:\n• Storlek: 56 m²\n• Planlösning: 2 rum och kök (just nu möblerad som två sovrum men vi kan enkelt byta säng mot soffa vid önskemål)\n• Inflyttning: 1 mars, flexibel framåt i tiden\n• Uthyrningsperiod: 1 år (med möjlighet till förlängning)\n• Inga husdjur och rökning ej tillåten\n• Förvaring: tillgång till barnvagnsrum och cykelförråd\n• Parkering: Parkeringsplats går att hyra via intern kö\n\nHyra & villkor:\n• Hyra: 9 400 kr/månad (vatten, värme, el och wifi ingår)\n• Deposition: Ingen deposition krävs, men du behöver skaffa egen hemförsäkring\n• Stabil inkomst och inga betalningsanmärkningar\n\nHör av dig vid intresse, kan ordna visning.",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 56.0,
+    "rent": 9400,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Tideräkningsgatan, Göteborg",
     "url": "https://qasa.com/p/1533829",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAPNYKBRCNR1NZHANA6SDFQC.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Virveltorget, Göteborg",
-    "url": "https://qasa.com/p/1533694",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAMTHZVH8ACJY5SS547W4KA2.jpg",
-    "description": "Ljus och modern 2:a i hjärtat av Kvillebäcken uthyres\n\nNu hyr jag ut min välplanerade tvåa om 61 kvm i attraktiva Kvillebäcken. Lägenheten är en nyproduktion och ligger på våning 4 med en härlig balkong i kvällssol.\n\nBostaden hyrs ut omöblerad och erbjuder en modern standard med fullt utrustat kök samt vitvaror såsom tvättmaskin och diskmaskin. Lägenheten har mycket goda förvaringsmöjligheter med flera garderober och skjutdörrar samt en genomtänkt planlösning som skapar en rymlig och trivsam känsla.\n\nFastigheten har en lugn och trevlig atmosfär med skötsamma grannar och en välskött förening där gemensamma utrymmen städas regelbundet.\n\nUthyrningen gäller initialt i 12 månader med möjlighet till förlängning.\n\nOmrådet\nLäget är mycket centralt med gångavstånd till spårvagn, som tar dig in till centrala Göteborg på cirka 6–7 minuter. I närområdet finns flera gym, bland annat Nordic Wellness och Fitness24Seven, samt matbutiker, restauranger och grönområden. Du har även nära till Ramberget med fina promenadstråk och utsiktsplatser.\n\nIngår i hyran:\n\n* El\n* Internet\n* Parkeringsplats i parkeringshus\n* Tvättmaskin\n* Diskmaskin\n\nVid intresse är du varmt välkommen att höra av dig med en kort presentation av dig själv.",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 61.0,
-    "rent": 15950,
-    "floor": 4,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-25T15:41:34+00:00", "clock": "15:41:34"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-25T20:53:56+00:00", "clock": "20:53:56"};
