@@ -6,7 +6,7 @@ window.HQRTM_SAMPLE = [
     "title": "Steen Priwins Gata, Göteborg",
     "url": "https://qasa.com/p/1533712",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAN50AKV45B4TWNG4BP3GR4S.jpg",
-    "description": "Modern, ljus 3:a med öppen planlösning för kök och vardagsrum, två rum som i dag används som sovrum samt ett förråd/garderob.\n\nTill lägenheter hör två stora balkonger. Balkongen mot innergården har förmiddagssol medan balkongen mot skogssidan har eftermiddagssol.\n\nLägenheten har bekvämligheter såsom hiss, tvättmaskin, torktumlare, handdukstork, diskmaskin, induktionshäll samt stor kyl och frys.\n\nVita väggar i alla rum, stenplattor i hall och badrum.\n\nTrevligt område i direkt anslutning til Delsjö-terrängen. Närhet till kommunikationer, livsmedelsbutik, post, paketbox och cafe.\n\nTill Göteborgs centrum kan du cykla på några minuter eller ta spårvagn nr 5. \n\nMöjlighet att hyra garageplats i huset.\nKostnad för varmvattenförbrukning tillkommer. \nLägenheten är djurfri. Huset är rökfritt. \n\nLägenheten hyrs ut möblerad under utlandsvistelse, mars-december 2027.  Ena sovrummet (ej på bild) har våningssäng. Denna kan monteras ner om ni önskar. \n\nVälkomna att boka visning!",
+    "description": "Modern, ljus 3:a med öppen planlösning för kök och vardagsrum, två rum som i dag används som sovrum samt ett förråd/garderob.\n\nTill lägenheter hör två stora balkonger. Balkongen mot innergården har förmiddagssol medan balkongen mot skogssidan har eftermiddagssol.\n\nLägenheten har bekvämligheter såsom hiss, tvättmaskin, torktumlare, handdukstork, diskmaskin, induktionshäll samt stor kyl och frys.\n\nVita väggar i alla rum, stenplattor i hall och badrum.\n\nTrevligt område i direkt anslutning til Delsjö-terrängen. Närhet till kommunikationer, livsmedelsbutik, post, paketbox och cafe.\n\nTill Göteborgs centrum kan du cykla på några minuter eller ta spårvagn nr 5. \n\nMöjlighet att hyra garageplats i huset.\nKostnad för varmvattenförbrukning tillkommer. \nLägenheten är djurfri. Huset är rökfritt. \n\nLägenheten hyrs ut möblerad, mars-december 2027.  Ena sovrummet (ej på bild) har våningssäng. Denna kan monteras ner om ni önskar. \n\nVälkomna att boka visning!",
     "district": "Göteborg",
     "rooms": 3.0,
     "area_m2": 79.0,
@@ -107,4 +107,4 @@ window.HQRTM_SAMPLE = [
     "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-25T01:41:39+00:00", "clock": "01:41:39"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-25T08:07:57+00:00", "clock": "08:07:57"};
