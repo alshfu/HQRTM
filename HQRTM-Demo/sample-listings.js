@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Brända Berget, Hovås",
+    "url": "https://qasa.com/p/1525512",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M9E8SB24ZWSJ5W1D9Y2DWP2M.png",
+    "description": "Möblerad 2 med egen entré och balkong – natursköna Brottkärr/Nya Hovås\n\nEn trivsam och rymlig lägenhet om 60 m² i ett lugnt och attraktivt villaområde i Brottkärr, nära Nya Hovås. Lägenheten ligger i en välskött villa, högt och avskilt på en lugn återvändsgata. Här erbjuds ett bekvämt boende med egen entré, separat kök, badrum och en privat balkong med härlig kvällssol.\n\n### Naturnära med stadens bekvämligheter\n\nHär bor du med skogen och vackra promenadstråk precis utanför dörren. Amundöns naturreservat, havet, badplatser och småbåtshamnar finns på nära avstånd. Inom en km ligger populära Nya Hovås med ett brett utbud av restauranger, caféer, mataffärer, gym, apotek och annan service i en trivsam småstadsmiljö. Busshållplats finns precis nedanför backen med regelbundna förbindelser till bland annat Chalmers, Vasaplatsen och centrala Göteborg.\n\n### Om lägenheten\n\n- **60 m², 2 rum och kök**\n- Egen entré\n- Rymligt vardagsrum med utgång till balkongen\n- Separat sovrum\n- Eget kök med mindre diskmaskin\n- Badrum med badkar\n- Privat och avskild balkong med kvällssol\n- Möblerad med dubbelsäng från Hästens, soffa, soffbord och köksbord (frivilligt)\n- Loungesoffa på balkongen\n- Möjlighet att använda egna möbler efter överenskommelse vid långsiktig uthyrning\n- Tvättmaskin installeras i januari 2027\n\nIngår ej i hyran:\n- El, värme, vatten, sophämtning tillkommer med 780kr/månad\n- Internet med snabbt fiber kan kopplas på för 350kr/månad\n- Parkeringsplats kan erbjudas för 300 kr/månad\n\n### Om uthyrningen\n\nLägenheten passar bäst för 1–2 personer som söker ett lugnt och långsiktigt boende.\n\nBostaden ligger i en villa där även en barnfamilj bor. Väggarna är väl ljudisolerade. Normala vardagsljud kan förekomma, och vi uppskattar ömsesidig hänsyn.\n\nVi söker skötsamma och ansvarsfulla hyresgäster med stabil ekonomi och goda referenser.\n\n**Rökfritt boende.**\n\nUthyrning till företag kan också vara aktuellt, förutsatt att de boende godkänns i förväg.\n\nVälkommen att höra av dig och berätta lite om dig själv!\n",
+    "district": "Hovås",
+    "rooms": 2.0,
+    "area_m2": 60.0,
+    "rent": 13890,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Nymånegatan, Göteborg",
+    "url": "https://qasa.com/p/1534326",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAT4CAE25QDA241C6FZ01TZV.jpg",
+    "description": "Jag hyr ut min fullt möblerade 2:a på 60 kvm i Kortedala. Det är en fräsch och rymlig  lägenhet med balkong och bra förvaring. Ett lugnt och tyst område med mycket familjer och grönområde i närheten. \nWi-Fi och värme ingår i hyran. \nHållplats är Runstavsgatan eller Nymånegatan, möjlighet till parkering finns. \n",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 60.0,
+    "rent": 11000,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Sägengatan, Hisings Backa",
     "url": "https://qasa.com/p/1531823",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MASEAKT48QAAEMT2MZ1BEYB7.jpg",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Mölnesjögatan, Angered",
-    "url": "https://qasa.com/p/1533809",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAPFJV3WDM69D7VRA1RC4WKQ.jpg",
-    "description": "Villa 140 m² i Angered för 10: 2 badrum, parkering | Endast företag\n\nHåll ihop arbetslaget under ett tak. Riktiga sängar för upp till tio, två badrum, egen tvätt och gemensam matplats gör vardagen smidig även under långa projekt.\n\nBOENDET\n• Villa ca 140 m², sovplatser för upp till 10 personer (enkelsängar och våningssängar)\n• Tv i 2 sovrum, skrivbord i flera sovrum (en sovdel i vardagsrummet är draperiavskild)\n• 2 badrum, fullt utrustat kök med diskmaskin, ugn och matplats, uteplats och trädgård\n\nDETTA INGÅR\n• Möblerat med sängkläder, wifi, mörkläggningsgardiner\n• Tvättmaskin, torktumlare, spis, mikro, kyl, frys, kaffebryggare och köksredskap\n• Parkering på fastigheten\n• Läge: Mölnesjögatan i Angered, nordöstra Göteborg\n\nPRIS & VILLKOR (ENDAST FÖRETAG)\nHyra från 25 000 kr/mån exkl. moms (upp till 4 personer). Fler personer eller längre projekt? Skicka antal, datum och projektort för offert. Flexibel hyresperiod. Företaget tecknar avtalet med samlad månadsfaktura. Vi hyr inte ut till privatpersoner.\n\n---\nENGLISH VERSION\n140 m² villa in Angered for 10: 2 baths, parking | Companies only\n\nKeep your crew under one roof. Real beds for up to ten, two bathrooms, in-house laundry and a shared dining area keep daily life running smoothly on long projects.\n\nTHE PROPERTY\n• Villa approx. 140 m², sleeps up to 10 (single beds and bunk beds)\n• TV in 2 bedrooms, desks in several bedrooms (one living room sleeping area separated by curtain)\n• 2 bathrooms, full kitchen with dishwasher, oven and dining area, patio and garden\n\nINCLUDED\n• Furnished with bed linen, Wi-Fi, blackout curtains\n• Washing machine, dryer, hob, microwave, fridge, freezer, coffee maker and kitchenware\n• Parking on the property\n• Location: Mölnesjögatan in Angered, north-east Gothenburg\n\nPRICE & TERMS (COMPANIES ONLY)\nRent from SEK 25,000/month excl. VAT (up to 4 guests). Larger crew or longer stay? Send headcount, dates and project location for a tailored quote. Flexible rental period. Company signs the agreement with one monthly invoice. No private rentals.",
-    "district": "Angered",
-    "rooms": 7.0,
-    "area_m2": 140.0,
-    "rent": 25000,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Lilla Idtjärnsgatan, Angered",
-    "url": "https://qasa.com/p/1533806",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAPFA2N9K1KYH5X09NYHVSR6.jpg",
-    "description": "Angered: 4 dubbelrum och 2 badrum för 8 | Endast företag\n\nTvå badrum och fyra tvåbäddsrum gör tidiga morgnar enklare. Laget får ett eget hus med egen entré, och ni slipper jaga hotellrum, frukostställen och parkering för varje person.\n\nBOENDET\n• Hus i två plan med egen entré\n• 4 sovrum, 8 enkelsängar (90 × 200 cm)\n• 2 badrum, ett med dusch och ett med badkar\n• 55 tums smart-tv och två soffor i vardagsrummet\n• Arbetsplats i flera sovrum\n• Kök med diskmaskin, ugn och matbord\n• Uteplats med utemöbler\n\nDETTA INGÅR\n• Möblerat med sängkläder\n• Wifi och mörkläggningsgardiner\n• Tvättmaskin, torkställ och strykjärn\n• Spis, mikrovågsugn, kyl/frys, kaffebryggare, husgeråd och porslin\n• En garageplats och en registrerad allmän parkeringsplats\n• Självincheckning med nyckelskåp\n\nLÄGE OCH PENDLING\nAngered i nordöstra Göteborg med matbutiker i närområdet.\n\nFLEXIBELT FÖR PROJEKT\n• Flexibel hyresperiod\n• Smidig inflyttning med självincheckning via nyckelskåp\n\nPRIS\nHyra från 25 000 kr/mån exkl. moms (avser upp till 4 personer). Fler personer eller längre period? Kontakta oss för offert.\n\nENDAST FÖRETAG\nFöretaget tecknar avtalet och får en samlad månadsfaktura. Vi hyr inte ut till privatpersoner.\n\nSÅ BOKAR NI\nBehöver ni boende för upp till åtta? Skicka datumen i dag.\nSkriv bara tre saker: antal personer, önskade datum och var projektet ligger.\n\n---\nENGLISH VERSION\nAngered: 4 twin rooms and 2 bathrooms for 8 | Companies only\n\nTwo bathrooms and four twin rooms make early mornings easier. Your crew gets a house with its own entrance, and you no longer need to chase hotel rooms, breakfast places and parking for each person.\n\nTHE PROPERTY\n• Two-storey house with private entrance\n• 4 bedrooms, 8 single beds (90 × 200 cm)\n• 2 bathrooms, one with shower and one with bathtub\n• 55-inch smart TV and two sofas in the living room\n• Workspace in several bedrooms\n• Kitchen with dishwasher, oven and dining table\n• Patio with outdoor furniture\n\nINCLUDED\n• Furnished, with bed linen\n• Wi-Fi and blackout curtains\n• Washing machine, drying rack and iron\n• Hob, microwave, fridge-freezer, coffee maker, cookware and tableware\n• One garage space and one registered public parking space\n• Self check-in with key box\n\nLOCATION AND COMMUTE\nAngered in north-east Gothenburg, with supermarkets nearby.\n\nFLEXIBLE FOR PROJECTS\n• Flexible rental period\n• Easy move in with self check-in via a key box\n\nPRICE\nRent from SEK 25,000/month excl. VAT (based on up to 4 guests). More guests or a longer stay? Contact us for a quote.\n\nCOMPANIES ONLY\nYour company signs the agreement and receives one consolidated monthly invoice. We do not rent to private individuals.\n\nHOW TO BOOK\nNeed housing for up to eight? Send us your dates today.\nJust tell us three things: number of people, preferred dates and where the project is.",
-    "district": "Angered",
-    "rooms": 5.0,
-    "area_m2": 115.0,
-    "rent": 25000,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-26T18:39:14+00:00", "clock": "18:39:14"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-26T22:26:12+00:00", "clock": "22:26:12"};
