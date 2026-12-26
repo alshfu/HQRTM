@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Gösta Berlings Gata, Hisings Backa",
+    "url": "https://qasa.com/p/1534001",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MARETPXZ7BGJ5JQA12PZARP9.jpg",
+    "description": "Newly Renovated 3 ROK (2 BHK) Apartment for Long-Term Rent – Hisings Backa\nSpacious and recently renovated 3 ROK  (76 sqm) available for long-term rent in Hisings Backa, right near Selma Lagerlöfs Torg.\nHighlights:\nSize: 76 sqm 3 ROK \nCondition: Recently renovated\nBalcony: Glazed balcony (inglasad balkong)\nStorage: Separate storage unit, barnvagen room and cyclerum included\nParking: Available\nLease: Long-term contract\nstart date : 1st week of February 2027\nConveniently located close to shops, services, and public transport connections around Selma Lagerlöfs Torg.\n",
+    "district": "Hisings Backa",
+    "rooms": 3.0,
+    "area_m2": 76.0,
+    "rent": 14500,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Molnvädersgatan, Göteborg",
     "url": "https://qasa.com/p/1533933",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAQA1M3ADQ50AJHK8P43SV36.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Steen Priwins Gata, Göteborg",
-    "url": "https://qasa.com/p/1533712",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAN50AKV45B4TWNG4BP3GR4S.jpg",
-    "description": "Modern, ljus 3:a med öppen planlösning för kök och vardagsrum, två rum som i dag används som sovrum samt ett förråd/garderob.\n\nTill lägenheter hör två stora balkonger. Balkongen mot innergården har förmiddagssol medan balkongen mot skogssidan har eftermiddagssol.\n\nLägenheten har bekvämligheter såsom hiss, tvättmaskin, torktumlare, handdukstork, diskmaskin, induktionshäll samt stor kyl och frys.\n\nVita väggar i alla rum, stenplattor i hall och badrum.\n\nTrevligt område i direkt anslutning til Delsjö-terrängen. Närhet till kommunikationer, livsmedelsbutik, post, paketbox och cafe.\n\nTill Göteborgs centrum kan du cykla på några minuter eller ta spårvagn nr 5. \n\nMöjlighet att hyra garageplats i huset.\nKostnad för varmvattenförbrukning tillkommer. \nLägenheten är djurfri. Huset är rökfritt. \n\nLägenheten hyrs ut möblerad, mars-december 2027.  Ena rummet (ej på bild) har våningssäng. Denna kan monteras ner om ni önskar. \n\nVi söker en skötsam, ansvarsfull hyresgäst med fast inkomst som tar väl hand om lägenheten. Vid intresse, skicka gärna ett meddelande med en kort presentation av dig själv, din sysselsättning och vilka som kommer att bo i lägenheten. \n\nVälkomna att boka visning!",
-    "district": "Göteborg",
-    "rooms": 3.0,
-    "area_m2": 79.0,
-    "rent": 14158,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-26T00:51:36+00:00", "clock": "00:51:36"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-26T06:52:44+00:00", "clock": "06:52:44"};
