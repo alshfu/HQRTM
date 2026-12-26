@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Sägengatan, Hisings Backa",
+    "url": "https://qasa.com/p/1531823",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MASEAKT48QAAEMT2MZ1BEYB7.jpg",
+    "description": "Välkommen till Sägengatan 67! En välplanerad tvåa med genomgående planlösning, fint ljusinsläpp och balkong i soligt söderläge.\n\nBostaden erbjuder ett rymligt kök med plats för matgrupp, helkaklat badrum, rofyllt sovrum och ett lättmöblerat vardagsrum med utgång till balkongen. Parkeringsplats ingår i månadsavgiften.\n\nI avgiften ingår även värme, kallvatten, kabel-TV och bredband 500/50. Till lägenheten hör ett källarförråd och föreningen erbjuder bland annat tvättstuga, cykel- och barnvagnsrum samt gästlägenhet.\n\nHär bor du i ett familjevänligt område med goda bussförbindelser till centrala Göteborg. På promenadavstånd ligger Selma Lagerlöfs torg med ett brett utbud av service, butiker och restauranger.",
+    "district": "Hisings Backa",
+    "rooms": 2.0,
+    "area_m2": 66.0,
+    "rent": 13500,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Nansensgatan, Göteborg",
     "url": "https://qasa.com/p/1533720",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAN93NYA8VT32T7BZVCWNKEZ.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Hovås Sandkulleväg, Hovås",
-    "url": "https://qasa.com/p/1533805",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAPF6WCD7V1PYM6QBF359RCY.jpg",
-    "description": "Hus i Hovås för 9: två vardagsrum, 4 p-platser | Endast företag\n\nEtt lugnt hus för team som ska prestera länge. Skrivbord i sovrummen, två vardagsrum att dela upp sig i och plats för fyra bilar. Vill någon jobba, någon se på tv och någon spela pingis går det samma kväll.\n\nBOENDET\n• 5 sovrum, 9 enkelsängar\n• Skrivbord i sovrummen\n• Ett sovutrymme avskiljs från vardagsrummet med draperi\n• Två vardagsrum med tv i vardagsrumsdelen, matplats och pingisbord\n• 1 badrum och 1 extra toalett\n• Kök med spis, ugn, kyl, frys och diskmaskin\n• Trädgård, utemöbler, grill och uterum\n\nDETTA INGÅR\n• Möblerat med sängkläder och handdukar\n• Wifi och mörkläggningsgardiner\n• Tvättmaskin och torktumlare\n• Kaffebryggare, husgeråd och porslin\n• Garage och parkering för upp till 4 bilar\n\nLÄGE OCH PENDLING\nHovås i södra Göteborg. Lugnt villaområde med bra utgångsläge för uppdrag i Askim, Mölndal och norra Halland.\n\nFLEXIBELT FÖR PROJEKT\n• Flexibel hyresperiod\n\nPRIS\nHyra från 25 000 kr/mån exkl. moms (avser upp till 4 personer). Fler personer eller längre period? Kontakta oss för offert.\n\nENDAST FÖRETAG\nFöretaget tecknar avtalet och får en samlad månadsfaktura. Vi hyr inte ut till privatpersoner.\n\nSÅ BOKAR NI\nPlanerar ni ett uppdrag söder om Göteborg? Säkra huset för era datum.\nSkriv bara tre saker: antal personer, önskade datum och var projektet ligger.\n\n---\nENGLISH VERSION\nHouse in Hovås for 9: two living rooms, parking for 4 | Companies only\n\nA calm house for teams on long assignments. Desks in the bedrooms, two living rooms to spread out in and space for four cars. Someone can work, someone can watch TV and someone can play table tennis on the same evening.\n\nTHE PROPERTY\n• 5 bedrooms, 9 single beds\n• Desks in the bedrooms\n• One sleeping area is separated from the living room by a curtain\n• Two living rooms with TV in the lounge area, dining area and table tennis\n• 1 bathroom and 1 extra toilet\n• Kitchen with hob, oven, fridge, freezer and dishwasher\n• Garden, outdoor furniture, barbecue and conservatory\n\nINCLUDED\n• Furnished, with bed linen and towels\n• Wi-Fi and blackout curtains\n• Washing machine and tumble dryer\n• Coffee maker, cookware and tableware\n• Garage and parking for up to 4 cars\n\nLOCATION AND COMMUTE\nHovås in southern Gothenburg. A quiet residential area, well placed for assignments in Askim, Mölndal and northern Halland.\n\nFLEXIBLE FOR PROJECTS\n• Flexible rental period\n\nPRICE\nRent from SEK 25,000/month excl. VAT (based on up to 4 guests). More guests or a longer stay? Contact us for a quote.\n\nCOMPANIES ONLY\nYour company signs the agreement and receives one consolidated monthly invoice. We do not rent to private individuals.\n\nHOW TO BOOK\nPlanning an assignment south of Gothenburg? Secure the house for your dates.\nJust tell us three things: number of people, preferred dates and where the project is.",
-    "district": "Hovås",
-    "rooms": 7.0,
-    "area_m2": 140.0,
-    "rent": 25000,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-26T13:55:13+00:00", "clock": "13:55:13"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-26T18:39:14+00:00", "clock": "18:39:14"};
