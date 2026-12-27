@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Sven Brolids Väg, Göteborg",
+    "url": "https://qasa.com/p/1533574",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAKJRN8DCE7HW33HZSTFH8KR.png",
+    "description": "Hyr ut min möblerade studentlägenhet på 25 kvm. Lägenheten är en etta med eget kök och badrum och ligger på våning 3 av 6.\n\nLägenheten är möblerad. Sängen är 140 cm.\n\n2 minuters promenad till närmaste spårvagnshållplats. Smidiga förbindelser till centrala Göteborg och universitet som nås inom cirka 30 minuter.\n\nHyra: 6 800 kr/månad. Internet, el, vatten och värme ingår i hyran.\n\nTillgång till gemensam tvättstuga, cykelrum och förråd.\n\nJag hyr ut lägenheten då jag har praktik på annan ort. \n\nViktigt: Enligt SGS regler behöver andrahandshyresgästen studera minst 15 hp per termin på plats vid Göteborgs universitet, Chalmers eller Linnéuniversitetet. Även studenter vid Linnéuniversitetet som studerar på plats i Göteborg omfattas av kraven.",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 25.0,
+    "rent": 6800,
+    "floor": 3,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Monsungatan, Göteborg",
     "url": "https://qasa.com/p/1534569",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAVXBT9V9CVP8TKGV2MVT1V8.png",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": null,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Sägengatan, Hisings Backa",
-    "url": "https://qasa.com/p/1531823",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MASEAKT48QAAEMT2MZ1BEYB7.jpg",
-    "description": "Välkommen till Sägengatan 67! En välplanerad tvåa med genomgående planlösning, fint ljusinsläpp och balkong i soligt söderläge.\n\nBostaden erbjuder ett rymligt kök med plats för matgrupp, helkaklat badrum, rofyllt sovrum och ett lättmöblerat vardagsrum med utgång till balkongen. Parkeringsplats ingår i månadsavgiften.\n\nI avgiften ingår även värme, kallvatten, kabel-TV och bredband 500/50. Till lägenheten hör ett källarförråd och föreningen erbjuder bland annat tvättstuga, cykel- och barnvagnsrum samt gästlägenhet.\n\nHär bor du i ett familjevänligt område med goda bussförbindelser till centrala Göteborg. På promenadavstånd ligger Selma Lagerlöfs torg med ett brett utbud av service, butiker och restauranger.",
-    "district": "Hisings Backa",
-    "rooms": 2.0,
-    "area_m2": 66.0,
-    "rent": 13500,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-27T14:55:35+00:00", "clock": "14:55:35"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-27T19:27:58+00:00", "clock": "19:27:58"};
