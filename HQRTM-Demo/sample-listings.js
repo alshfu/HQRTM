@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Lenvädersgatan, Göteborg",
+    "url": "https://qasa.com/p/1534761",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAWMVY7TW1ECA3AHDENA00GF.jpg",
+    "description": "🏡 Fin och välplanerad tvåa uthyres på Lenvädersgatan!\n\nNu finns möjlighet att hyra en trevlig och välplanerad lägenhet med ett sovrum och ett rymligt vardagsrum.\n\nLägenheten har ett attraktivt och centralt läge med närhet till det mesta du behöver i vardagen.\n\n📍 Läget erbjuder:\n\n* Nära till spårvagn och bussar.\n* Bra kollektivtrafikförbindelser.\n* Nära till mataffärer och shopping.\n* Närhet till skog och grönområden för härliga promenader.\n* Centralt läge med närhet till allt.\n\nLägenheten ligger på våning 3 (observera att hiss saknas).\n\nÄr du intresserad eller vill veta mer? Hör gärna av dig via privat meddelande! 🌸",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 52.0,
+    "rent": 9000,
+    "floor": 3,
+    "has_balcony": null,
+    "has_kitchen": null,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Körkarlens gata, Hisings Backa",
+    "url": "https://qasa.com/p/1534745",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAWK6JV5CZHQ4QC3NMC0VHN3.jpg",
+    "description": "Hej,\n\nInflyttning 2027-02-01. \n\nJag har en fräsch 3a till uthyrning omgående på 74,3 kvm. Hisingsbacka nära Selma Lagetlöfstorg. Lägenheten hyrs ut omöblerad. \n\nTvättmaskin och torktumlare finns i badrummet. \nInglasad balkong. \nStora klädskåp som sväljer det mesta en liten familj har och lite till. \nVardagsrum, kök och det lilla sovrummet är nymålat. \nStora fina gårdar för barn att leka på precis utanför huset. \nSelma torg är några min promenad bort med olika butiker till ert förfogande. \nTransport alternativ finns det gott om till och från centrum. Annars är det en knapp 10min bilfärd till centrala Göteborg. \n\nI avgiften som ni betalar ingår även följande:\nBredband \nGarage med fjärrkontroll \nElektricitet \nUthyrningen är 1år med möjlighet för förlängning ytterligare 1år. \n\nNi måste bli godkända av föreningen innan ni kan hyra lägenheten. \n\nSkicka ett PM vid intresse. \nAnnons kvar= lägenheten kvar. \n1 Månadshyra i deposition eller om ni är godkända via Qasa så slipper ni deposition.\n\nHyran är satt, jag behöver inga råd, kommentarer eller dylikt. ",
+    "district": "Hisings Backa",
+    "rooms": 3.0,
+    "area_m2": 71.0,
+    "rent": 15000,
+    "floor": null,
+    "has_balcony": true,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Sven Brolids Väg, Göteborg",
     "url": "https://qasa.com/p/1533574",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAKJRN8DCE7HW33HZSTFH8KR.png",
@@ -14,21 +44,6 @@ window.HQRTM_SAMPLE = [
     "floor": 3,
     "has_balcony": null,
     "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Monsungatan, Göteborg",
-    "url": "https://qasa.com/p/1534569",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAVXBT9V9CVP8TKGV2MVT1V8.png",
-    "description": "Hyra ut min lägenhet pga flytt. Prova på 3-6 eller + månader. Full möblerad med internet, tv, inglasad balkong, passar för dig som vill prova bo i Göteborg eller områden. Kan tänker på att hyra ut på vecka-vis lr månad vis också. ",
-    "district": "Göteborg",
-    "rooms": 1.5,
-    "area_m2": 37.0,
-    "rent": 12800,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": null,
     "listing_type": "fcfs"
   },
   {
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Nymånegatan, Göteborg",
-    "url": "https://qasa.com/p/1534326",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAT4CAE25QDA241C6FZ01TZV.jpg",
-    "description": "Jag hyr ut min fullt möblerade 2:a på 60 kvm i Kortedala. Det är en fräsch och rymlig  lägenhet med balkong och bra förvaring. Ett lugnt och tyst område med mycket familjer och grönområde i närheten. \nWi-Fi och värme ingår i hyran. \nHållplats är Runstavsgatan eller Nymånegatan, möjlighet till parkering finns. \n",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 60.0,
-    "rent": 11000,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-27T19:27:58+00:00", "clock": "19:27:58"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-27T23:09:45+00:00", "clock": "23:09:45"};
