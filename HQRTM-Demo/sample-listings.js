@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Långåsliden, Göteborg",
+    "url": "https://qasa.com/p/839646",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/181331163c4279dc196f83bbdc22b5d7c34d8fb1ee887abd7a7d7dca329336ed.jpg",
+    "description": "Centralt trevligt rum i attraktivt område\n\nRum med separat ingång, 20 kvm, med mini-kök, tv, gratis wifi,  fullt möblerat, tillgång till badrum, fri parkering, hyra: 4900 kr. God ref erfordras. Endast till män, rök- och spritfria. Deposition.",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 20.0,
+    "rent": 4900,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Lenvädersgatan, Göteborg",
     "url": "https://qasa.com/p/1534761",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MAWMVY7TW1ECA3AHDENA00GF.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Brända Berget, Hovås",
-    "url": "https://qasa.com/p/1525512",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M9E8SB24ZWSJ5W1D9Y2DWP2M.png",
-    "description": "Möblerad 2 med egen entré och balkong – natursköna Brottkärr/Nya Hovås\n\nEn trivsam och rymlig lägenhet om 60 m² i ett lugnt och attraktivt villaområde i Brottkärr, nära Nya Hovås. Lägenheten ligger i en välskött villa, högt och avskilt på en lugn återvändsgata. Här erbjuds ett bekvämt boende med egen entré, separat kök, badrum och en privat balkong med härlig kvällssol.\n\n### Naturnära med stadens bekvämligheter\n\nHär bor du med skogen och vackra promenadstråk precis utanför dörren. Amundöns naturreservat, havet, badplatser och småbåtshamnar finns på nära avstånd. Inom en km ligger populära Nya Hovås med ett brett utbud av restauranger, caféer, mataffärer, gym, apotek och annan service i en trivsam småstadsmiljö. Busshållplats finns precis nedanför backen med regelbundna förbindelser till bland annat Chalmers, Vasaplatsen och centrala Göteborg.\n\n### Om lägenheten\n\n- **60 m², 2 rum och kök**\n- Egen entré\n- Rymligt vardagsrum med utgång till balkongen\n- Separat sovrum\n- Eget kök med mindre diskmaskin\n- Badrum med badkar\n- Privat och avskild balkong med kvällssol\n- Möblerad med dubbelsäng från Hästens, soffa, soffbord och köksbord (frivilligt)\n- Loungesoffa på balkongen\n- Möjlighet att använda egna möbler efter överenskommelse vid långsiktig uthyrning\n- Tvättmaskin installeras i januari 2027\n\nIngår ej i hyran:\n- El, värme, vatten, sophämtning tillkommer med 780kr/månad\n- Internet med snabbt fiber kan kopplas på för 350kr/månad\n- Parkeringsplats kan erbjudas för 300 kr/månad\n\n### Om uthyrningen\n\nLägenheten passar bäst för 1–2 personer som söker ett lugnt och långsiktigt boende.\n\nBostaden ligger i en villa där även en barnfamilj bor. Väggarna är väl ljudisolerade. Normala vardagsljud kan förekomma, och vi uppskattar ömsesidig hänsyn.\n\nVi söker skötsamma och ansvarsfulla hyresgäster med stabil ekonomi och goda referenser.\n\n**Rökfritt boende.**\n\nUthyrning till företag kan också vara aktuellt, förutsatt att de boende godkänns i förväg.\n\nVälkommen att höra av dig och berätta lite om dig själv!\n",
-    "district": "Hovås",
-    "rooms": 2.0,
-    "area_m2": 60.0,
-    "rent": 13890,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-27T23:09:45+00:00", "clock": "23:09:45"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-28T02:51:24+00:00", "clock": "02:51:24"};
