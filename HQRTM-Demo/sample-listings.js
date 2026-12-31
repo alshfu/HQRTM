@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Framnäsgatan, Göteborg",
+    "url": "https://qasa.com/p/1537169",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB5FN0Y3TGZBCS4GCF5DSVJ7.jpg",
+    "description": "Lägenheten är en trea på 62 kvadratmeter. Hyresgästen får ett rum och vardagsrummet. Min pojk bor i ett rum och rör sig mest mellan rummet, köket och badrummet. Ni delar kök och badrum. \n\nJag söker helst en veckopendlare då jag själv ska hyra ett rum i Stockholm fram till sommaren, med chans till förlängning.  El ingår i hyran vid normalanvändning. Wi-Fi finns. ",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 45.0,
+    "rent": 7500,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Delsjövägen, Göteborg",
     "url": "https://qasa.com/p/1483739",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB4HGGVQ5Q9JK9PPYNK0THQB.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Monsungatan, Göteborg",
-    "url": "https://qasa.com/p/1536646",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB3ERMZ932TMDVKX21XR2R5X.jpg",
-    "description": "\n\nUthyres till ordningsam person!\n\nCentral lägenhet i Göteborg tillgänglig från mars - tills vidare, med 2 månaders uppsägningstid.\n\nHyra 15 000/mån. Då ingår allt (Internet, TV-kanaler, el, varm- och kallvatten. Lägenheten är möblerad.\n\nBelägen i populära Eriksberg, Göteborg, med en kvadratsmart planlösning på 2 rum och 46kvm + en inglasad balkong på 14kvm med havsutsikt och söderläge.\n\nI huset finns även faciliteter som övernattningslägenhet, bastu och föreningslokal.\n\nMed 1 minuts promenadsavstånd finns det kommunikationer som snabbt tar dig till centrala Göteborg.",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 46.0,
-    "rent": 14158,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-31T01:54:14+00:00", "clock": "01:54:14"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-31T08:57:06+00:00", "clock": "08:57:06"};
