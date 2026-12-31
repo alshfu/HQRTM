@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Backadalsgatan, Hisings Backa",
+    "url": "https://qasa.com/p/905677",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/0818637e89ecc0deacf5d389e67a5d0e31a45548981c8c45dcff4d66e71516d1.jpg",
+    "description": "Studentrum/ övernattningsrum\n Det är ett rum ledigt i ett stor villa, det bor totalt 8 personer inklusive dig som delar badrum, toalett, kök, tvättstuga.   Ni har egen ingång via hall/ trappa. Ni har eget  fack i kyl och frys. Eget skåp i köket. Kök utrustat med alla bekvämligheter.  El. vatten, fiber ingår.  Gräsmatta med möjlighet till att grilla utomhus.\n\nRummet är trevligt möblerat med soffa, säng, garderob och skrivbord.  Rummet är avsett för en person. \n\n Lämna era uppgifter och berätta vem ni är så hör jag av mig. Rummet är bara avsett för en person , ingen rökning inne och inga fimpar ute.  \n\n",
+    "district": "Hisings Backa",
+    "rooms": 1.0,
+    "area_m2": 15.0,
+    "rent": 6300,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Fyrklöversgatan, Göteborg",
+    "url": "https://qasa.com/p/1537490",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB6NNG6VH03EQY7EHD1EK5XK.jpg",
+    "description": "Hej på er,\n\nJag har ett rum ( 2.5 m×3,5 m) att hyra ut  som inneboende . Den ligger på fyrklöversgatan 52 i Hisingen , 5 mins till backaplan och 12 mins till centrum. \n\nDet är bara jag och min fru . Jag träffa mina barn ibland varande helg . Vi bor i ett stort lägenhent 83 kvm och vi är rene och snälle manniskor. Jag jobba natt jobb och min fru har skole på dagen.\n\nJag letar efter enn tej student eller en kvinna som jobba. \n\nRökfri hem och inget alkohol heller.\n\nIngor i hyran; El, kallt varm vatten. Köket, vardagsrum.\n\nObs: finns två katter hemma men dem har egent rum.\n\nMvh Maschou.\n\n---------------\n\nHello everyone,\n\nWe are a familly of two person who live in a large appartment 83kvm, four rooms, seeking a female student or a woman who has work . \n\nI do have a night jobb from sunday night till freday morning. My wife attends school during the days. My kids may visits us every two weekens sometimes but they are very sweets and kind. \n\nThe rent includes; El, warm and cold water, kitchen facilities, living room.\n\nOnly no smoking and drinking person.\n\nNote: we do have two clean cats who have their own place.\n\nThanks for reading and understanding.\n\nMaachou.",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 10.0,
+    "rent": 5000,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Lillhagsvinkeln 29, Göteborg",
     "url": "https://qasa.com/p/1537390",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/6c8490ee242c1d93b740b61d9df5672dedffdad6fcce216e4880ad99b94439f8.png",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Delsjövägen, Göteborg",
-    "url": "https://qasa.com/p/1483739",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB4HGGVQ5Q9JK9PPYNK0THQB.jpg",
-    "description": "Rymlig källardel med egen ingång i Skår uthyres (Inneboende)\n\nI en tvåfamiljsvilla i attraktiva Skår finns nu en rymlig, avskild källardel ledig för uthyrning till inneboende. Utrymmet har egen ingång och ligger cirka 100 meter från spårvagnshållplatsen för linje 5. \nMinsta hyrestid är sex månader.\n\nDen uthyrda delen av bostaden är delvis möblerad (se bilder) och består av sov-/allrum med tillgång till:\n• eget pentry/kök\n• egen toalett och dusch\n• egen ingång\n\nBoendet passar bra för en person eller ett par, och fungerar även utmärkt som övernattningsboende för dig som veckopendlar. \nEj lämpligt för barnfamiljer.\n\nDetta ingår i hyran\nVatten, värme, internet, sophantering samt fast avgift för elabonnemang.\n\nTillkommer: Egen elförbrukning (mäts separat och betalas av den inneboende).\n\nDen inneboende ansvarar även för egen hemförsäkring samt flyttstädning vid utflytt. Flyttstädningen utförs via hyresvärdens anlitade städfirma (kostnaden låg i maj 2026 på cirka 3 000 kronor).\n\nHyra\n• 1 person: 8 200 kr/månad\n• 2 personer: 8 600 kr/månad\n\nHyresform: Inneboende\nMinsta hyrestid: 6 månader\n\nSpacious basement rooms with private entrance for rent in Skår (Lodger)\n\nA spacious, private basement area in a two-family house in the attractive Skår neighbourhood is available to rent under a lodger agreement.\n\nThe space has its own private entrance and is located approximately 100 metres from the line 5 tram stop. The minimum rental period is six months.\n\nThe rented part of the house is partly furnished (see photos) and consists of living/sleeping space with:\n• a private kitchen/kitchenette\n• a private bathroom with shower\n• a private entrance\n\nThe accommodation is well suited for one person or a couple, and is also a convenient weekday or overnight stay for someone commuting to Gothenburg. Not suitable for families with children.\n\nIncluded in the rent\nWater, heating, internet, waste collection, and the fixed electricity grid fee.\n\nNot included: Electricity consumption is measured and paid separately by the lodger.\n\nThe lodger is also responsible for their own home insurance and move-out cleaning. Move-out cleaning is arranged through the landlord’s cleaning company (the cost was approximately SEK 3,000 in May 2026).\n\nRent\n• 1 person: SEK 7,900 per month\n• 2 persons: SEK 8,500 per month\nRental arrangement: Lodger agreement (Inneboende)\nMinimum rental period: 6 months",
-    "district": "Göteborg",
-    "rooms": 2.0,
-    "area_m2": 50.0,
-    "rent": 8200,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Seminariegatan, Göteborg",
-    "url": "https://qasa.com/p/1537102",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB4D0XTBBW2GF64Z9ZGH1MDK.jpg",
-    "description": "LINNÉSTADEN – ANNEDAL\nSeminariegatan 6\n\nStor lägenhet om 122 kvm, 5 RoK\n\nUthyres i andra hand under perioden 2027-02-15–2027-08-31.\n\nLägenheten är en ljus 6:a, omgjord till en 5:a, belägen på våning 2.\n\nPraktisk planlösning med två badrum med dusch, balkong i västerläge och stor diskmaskin. Anslutningar för tvättmaskin och torktumlare finns i ett av badrummen.\n\nI husets tvättstuga finns fyra självdoserande tvättmaskiner, torktumlare, torkskåp och torkrum.\n\nHuset har en stor, modern hiss och självöppnande entrédörrar. Det finns tre entréer till huset, varav en har direkt anslutning till spårvagnshållplatsen.\n\nIdylliskt och lugnt läge med stora innergårdar och Hemköp på gården.\n\nI närheten finns flera förskolor och skolor, många trevliga restauranger och caféer samt Slottsskogen, Botaniska trädgården och Änggårdsbergen.\n\nKällarförråd ingår.\n\nParkering med möjlighet till elbilsladdning finns i parkeringshuset intill.\n\nHyresvillkor\n\nLägenheten hyrs ut omöblerad.\nHyra: 14 285 kr/månad.\nEventuell allmän hyreshöjning för 2027 tillkommer.\nEl och internet ingår inte.\nParkering: 1 875 kr/månad.\nReferenser från tidigare hyresvärd erfordras.\nEn månadshyra i deposition.\nHyresgäst som hyr både lägenheten och parkeringsplatsen prioriteras.",
-    "district": "Göteborg",
-    "rooms": 5.0,
-    "area_m2": 122.0,
-    "rent": 14285,
-    "floor": 2,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-31T17:02:46+00:00", "clock": "17:02:46"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-31T22:37:18+00:00", "clock": "22:37:18"};
