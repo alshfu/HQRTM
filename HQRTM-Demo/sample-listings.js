@@ -3,6 +3,21 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Delsjövägen, Göteborg",
+    "url": "https://qasa.com/p/1483739",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB4HGGVQ5Q9JK9PPYNK0THQB.jpg",
+    "description": "Rymlig källardel med egen ingång i Skår uthyres (Inneboende)\n\nI en tvåfamiljsvilla i attraktiva Skår finns nu en rymlig, avskild källardel ledig för uthyrning till inneboende. Utrymmet har egen ingång och ligger cirka 100 meter från spårvagnshållplatsen för linje 5. \nMinsta hyrestid är sex månader.\n\nDen uthyrda delen av bostaden är delvis möblerad (se bilder) och består av sov-/allrum med tillgång till:\n• eget pentry/kök\n• egen toalett och dusch\n• egen ingång\n\nBoendet passar bra för en person eller ett par, och fungerar även utmärkt som övernattningsboende för dig som veckopendlar. \nEj lämpligt för barnfamiljer.\n\nDetta ingår i hyran\nVatten, värme, internet, sophantering samt fast avgift för elabonnemang.\n\nTillkommer: Egen elförbrukning (mäts separat och betalas av den inneboende).\n\nDen inneboende ansvarar även för egen hemförsäkring samt flyttstädning vid utflytt. Flyttstädningen utförs via hyresvärdens anlitade städfirma (kostnaden låg i maj 2026 på cirka 3 000 kronor).\n\nHyra\n• 1 person: 8 200 kr/månad\n• 2 personer: 8 600 kr/månad\n\nHyresform: Inneboende\nMinsta hyrestid: 6 månader\n\nSpacious basement rooms with private entrance for rent in Skår (Lodger)\n\nA spacious, private basement area in a two-family house in the attractive Skår neighbourhood is available to rent under a lodger agreement.\n\nThe space has its own private entrance and is located approximately 100 metres from the line 5 tram stop. The minimum rental period is six months.\n\nThe rented part of the house is partly furnished (see photos) and consists of living/sleeping space with:\n• a private kitchen/kitchenette\n• a private bathroom with shower\n• a private entrance\n\nThe accommodation is well suited for one person or a couple, and is also a convenient weekday or overnight stay for someone commuting to Gothenburg. Not suitable for families with children.\n\nIncluded in the rent\nWater, heating, internet, waste collection, and the fixed electricity grid fee.\n\nNot included: Electricity consumption is measured and paid separately by the lodger.\n\nThe lodger is also responsible for their own home insurance and move-out cleaning. Move-out cleaning is arranged through the landlord’s cleaning company (the cost was approximately SEK 3,000 in May 2026).\n\nRent\n• 1 person: SEK 7,900 per month\n• 2 persons: SEK 8,500 per month\nRental arrangement: Lodger agreement (Inneboende)\nMinimum rental period: 6 months",
+    "district": "Göteborg",
+    "rooms": 2.0,
+    "area_m2": 50.0,
+    "rent": 8200,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Seminariegatan, Göteborg",
     "url": "https://qasa.com/p/1537102",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB4D0XTBBW2GF64Z9ZGH1MDK.jpg",
@@ -90,21 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": true,
     "has_kitchen": null,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Hedtångsvägen, Hovås",
-    "url": "https://qasa.com/p/1536579",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB3AFM6N2SCNC8CP961ZKY8D.jpg",
-    "description": "Jag hyr ut min fina och välplanerade tvåa på 42 kvm i populära Nya Hovås. Lägenheten ligger på 5 våningen och har en balkong. Här bor man i ett tryggt och lugnt område med närhet till allt man behöver.\n\nBara någon minuts promenad bort finns ICA, apotek, gym, restauranger, caféer och butiker. Busshållplats ligger endast 100 meter bort och tar dig till centrum på cirka 20 minuter. Dessutom är det nära till havet och fina promenader.\n\nI hyran ingår vatten, värme och bredband. Lägenheten har bra förvaringsmöjligheter samt en klädkammare i anslutning till sovrummet. I badrummet finns en kombimaskin för både tvätt och tork.",
-    "district": "Hovås",
-    "rooms": 2.0,
-    "area_m2": 42.0,
-    "rent": 12000,
-    "floor": 5,
-    "has_balcony": true,
-    "has_kitchen": null,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-30T21:32:30+00:00", "clock": "21:32:30"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2026-12-31T01:54:14+00:00", "clock": "01:54:14"};
