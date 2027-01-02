@@ -3,6 +3,36 @@
 window.HQRTM_SAMPLE = [
   {
     "source": "qasa",
+    "title": "Donsö bryggväg, Donsö",
+    "url": "https://qasa.com/p/1538043",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MBAJK3RRC8GSBHRSAXQDVJMQ.jpg",
+    "description": "Litet ombonat och trevligt hus på vackra Donsö i Göteborgs södra skärgård. Uthyres from 24/8- 31/5 2027, gärna till student. \n\nHuset har 1 sovrum, köksvrå och vardagsrum, hall och badrum med dusch. Det är fullt möblerat samt fullt köksutrustat med kyl, frys, spis, ugn, mikro, porslin, kastruller etc. El, vatten & wifi ingår i hyran. \n\nPendlingstid till centrala Göteborg är ca 50 min, färja till Saltholmen tar ca 20 min. Huset ligger nära färja och ICA butik,  5-10 min promenad. \nPå Donsö och Styrsö finns fina badvikar och naturstigar, det går en bro över till Styrsö.\n\nCharming little house on beautiful Donsö island for rent from August 24th to May 31st 2027, ideal for a student studying in Gothenburg. \n\nThe house has one bedroom, a living room, small kitchen and bathroom w shower. It is fully furnished and kitchen is fully equipped with fridge, freezer, oven, microwave, coffee maker and kitchen ware. \nElectricity, water and wifi is included in the rent.\n\nCommuting to central Gothenburg takes approx 50 minutes and ferry to Saltholmen takes approx 20 minutes. The house is close to the ferry and to the local foodstore.\nDonsö and its neighbour island Styrsö both have lovely nature trails and beaches , there is a bridge connecting the two islands.\n",
+    "district": "Donsö",
+    "rooms": 2.5,
+    "area_m2": 42.0,
+    "rent": 6700,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
+    "title": "Baldersgatan, Göteborg",
+    "url": "https://qasa.com/p/1501375",
+    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01M6PSFFRH0KPWXDTA60ZZQY74.jpg",
+    "description": "1 möblerat rum (20m2) uthyres i befintlig fyra på 120 m2, centralt belägen, till 1 person.\nDelat badrum och kök. Bredband, vatten och värme ingår. Elkostnad tillkommer. \nBra kommunikationer till övriga områden i Göteborg. \nDeposition på en månadshyra krävs.\nThis object is only rented to 1 person.\n",
+    "district": "Göteborg",
+    "rooms": 1.0,
+    "area_m2": 20.0,
+    "rent": 5600,
+    "floor": null,
+    "has_balcony": null,
+    "has_kitchen": true,
+    "listing_type": "fcfs"
+  },
+  {
+    "source": "qasa",
     "title": "Älvhålegatan, Göteborg",
     "url": "https://qasa.com/p/1537988",
     "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB9K477BD6DCYTZAREZ02S2F.jpg",
@@ -75,36 +105,6 @@ window.HQRTM_SAMPLE = [
     "has_balcony": null,
     "has_kitchen": true,
     "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Batterivägen, Göteborg",
-    "url": "https://qasa.com/p/1537912",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/01MB99ETG0SCSWC9JBX5G0WWED.jpg",
-    "description": "\n\nNybyggt parhus i Hjuvik, Torslanda med 500m till havet. Huset byggdes 2023 och vi hyr ut det tillsvidare eftersom vi bor utomlands pga jobb. Huset har 4 sovrum, 2 badrum, komplett kök från HTH, tvätt/tork, carport med EV laddare - ett komplett hus helt enkelt med allt man behöver. Förskola och busshållplats ligger 300m bort. Det tar c. 10 till Volvo Torslanda och 20minuter till centrala Göteborg. Bostaden hyrs ut omöblerad tillsvidare.\n\nNewly built coupled house 500m to the ocean in Hjuvik/Torslanda. The house was built in 2023 and we are renting it out due to outbound expat-contract. The house have 4 bedrooms, 2 baths (one with shower, one with bathtub), fully equipped kitchen, laundry room with washer/dryer, a lot of storage, two parking spots (one with EV charger), large patio etc.  \n\nClose to school / pre-school (300m), bus stop with express bus to city center is just 200m away. Volvo Cars is a 10min drive away, and AB Volvo in Lundby 15min away. Perfect for families with young children as there are many kids in the area and close to school and activities.\n\n",
-    "district": "Göteborg",
-    "rooms": 5.0,
-    "area_m2": 127.0,
-    "rent": 17500,
-    "floor": null,
-    "has_balcony": null,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
-  },
-  {
-    "source": "qasa",
-    "title": "Lillhagsvinkeln 25, Göteborg",
-    "url": "https://qasa.com/p/1537836",
-    "image_url": "https://qasa-static-prod.s3-eu-west-1.amazonaws.com/img/f57fd80466874aa4db8f6afc94b0fe43c8ad13db0afe674290b33a6e5dc73059.png",
-    "description": "3 rum och kök med högt i tak och höga fönsterpartier. Trevlig stor balkong åt en park mot väster med eftermiddagssol.\nhttps://www.tornet.se/\n(Hyresförhandlingar pågår, oftast går hyran upp med start i början av året.)",
-    "district": "Göteborg",
-    "rooms": 3.0,
-    "area_m2": 74.0,
-    "rent": 14312,
-    "floor": null,
-    "has_balcony": true,
-    "has_kitchen": true,
-    "listing_type": "fcfs"
   }
 ];
-window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2027-01-02T00:31:12+00:00", "clock": "00:31:12"};
+window.HQRTM_META = {"count": 7, "region": "Göteborg", "sources": {"qasa": 7}, "generatedAt": "2027-01-02T06:59:36+00:00", "clock": "06:59:36"};
